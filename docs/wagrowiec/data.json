@@ -1,15 +1,15 @@
 {
- "updated": "2026-11-28T19:19:48.645Z",
+ "updated": "2026-11-28T22:06:33.074Z",
  "news": [
   {
-   "t": "Najładniejsze trasy rowerowe w okolicy Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVVJ2M0NRbGx4N0M1b1BWNENpcnpIb0JPZndFSHhyNmI1RGdsTU4yWHBOS1hkaWdwaC1yRlI2UFJYUkVrQTd0aTZDQTNJekN2RFU3VjB4ZXV2WU95THc3M0o5empNQllFa3BNaVlOeHlOUllUa2pvZl9MVm51M2ZhbjZZbGY4Ui1rWVVFclZSWWRXVVhFVGd3RlI2b0U4ZGZucGNGemhWM2xMOXBXTVliTDVQLXdobUs2el9aS0c2dUQ3M1R5M2g4TjZXbGFENnluaHRiajA3OVY3NS1wREdiQW5IaGZnams?oc=5",
+   "t": "Sprawdź, czy spadnie dzisiaj (28.11) śnieg w Wągrowcu. Prognoza pogody na najbliższe dni",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3ZfelhCNWROTXpYUTRrbFN1MDM5NnlUOG41UXhmaThHUWh4MHIzNGlrTVYtQVFWcFY5eExDR2J3TE1uU0g5MGFRWDV2SVhrWUFGUFVMSXBiYWRMemd2WU81Uk5LMjhYN3d5dUNRSldKMl9CdzFaMlc4MzhwV0VPSmt5SWZncHZjOWl4QVhRSk5HRHV5UGN1a0Jhd0N3VG12Q2c3bVJPbzN3VUxqQ3NjYjAtSlNGODJaNmtaUFplRWZXMzkzVVZqN2xQU3NLUW8?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-28"
   },
   {
-   "t": "Sprawdź, czy spadnie dzisiaj (28.11) śnieg w Wągrowcu. Prognoza pogody na najbliższe dni",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS3ZfelhCNWROTXpYUTRrbFN1MDM5NnlUOG41UXhmaThHUWh4MHIzNGlrTVYtQVFWcFY5eExDR2J3TE1uU0g5MGFRWDV2SVhrWUFGUFVMSXBiYWRMemd2WU81Uk5LMjhYN3d5dUNRSldKMl9CdzFaMlc4MzhwV0VPSmt5SWZncHZjOWl4QVhRSk5HRHV5UGN1a0Jhd0N3VG12Q2c3bVJPbzN3VUxqQ3NjYjAtSlNGODJaNmtaUFplRWZXMzkzVVZqN2xQU3NLUW8?oc=5",
+   "t": "Najładniejsze trasy rowerowe w okolicy Wągrowca",
+   "l": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVVJ2M0NRbGx4N0M1b1BWNENpcnpIb0JPZndFSHhyNmI1RGdsTU4yWHBOS1hkaWdwaC1yRlI2UFJYUkVrQTd0aTZDQTNJekN2RFU3VjB4ZXV2WU95THc3M0o5empNQllFa3BNaVlOeHlOUllUa2pvZl9MVm51M2ZhbjZZbGY4Ui1rWVVFclZSWWRXVVhFVGd3RlI2b0U4ZGZucGNGemhWM2xMOXBXTVliTDVQLXdobUs2el9aS0c2dUQ3M1R5M2g4TjZXbGFENnluaHRiajA3OVY3NS1wREdiQW5IaGZnams?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-28"
   },
@@ -32,8 +32,14 @@
    "d": "2026-11-28"
   },
   {
-   "t": "Losowania z 28.11.2026 przyniosły nowe wyniki. Zobacz, czy jesteś wśród wygranych",
-   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcEg4RUxaQk1BNjBtQ1VYTGNyam11MWQ3T3AtOVVNWHZuVkYyVFE1RjNzRDc1YnJ0d2JwaWd6ckczQ0JzaE5hWVpfRnowTDgxaGVnSHpiWmszUXZMM3FHdTBFRVhrU1lxZ1ItSjJabnFUb1FUTjBqZHh3V21lV1RWcFZ2RnF3ejkxR3E3MUx3QWlvTVZMcjhaTENVekVXSWh6VE91MG1nZ0pmWGh1Z3hqU2ZvRFVPamFTZVlHQ3IweG11bkd5dVRFX0NR?oc=5",
+   "t": "Czy Twoje liczby zostały wylosowane 28.11.2026? Poznaj wyniki gier lotto",
+   "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjJUTWJDcGdpZjVUbGNvbnhYYWFUSk5FY2ZjQ1FLMWdKclMtTmpHWnAtWHk0Y29LVFE1ZTFsXzdZeGVia1dzVG9xem9KRlBnMXZyamctRF9zNmh0YWJaWV8wdVFpMTVQSlRmY2pyMldmM2RLdm45YWJ1MnBjSWs2bmRFMG1YVkU0MkJLbXhqVS1jOHFGSnN0R2poLWxMbnh5bWVzOGJLM2FqWUFTVjI5SlJR?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-11-28"
+  },
+  {
+   "t": "Jakie liczby padły w losowaniach z 28.11.2026? Sprawdź, czy wygrałeś",
+   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY0tfVEsxLUNhbzdLT210d2lUVldiMG4zaXhWdHkyVGw1bTRtYzRMdkZyVHAyNjVXbGk4X2FqYnB2WkZwNHVWeVBVUXR2SnRvYVV5RG1aWF9WNE9SSHFRbzJjYUQzZ2FiaW80SHQ2eWlkbW96bXZEQ25WbWMtb2ZxU2Q4ZUM0TmJOc3hOTVJud3RYczlQX2JDR2lROVJvYXNObzdtTUwwbDliYWNhM2pXLWxQU0x3dkZ4?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-28"
   },
@@ -41,12 +47,6 @@
    "t": "Wczorajsze wydarzenia, które warto znać. Oto skrót prasowy - Wągrowiec (28.11).",
    "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdUpBNkJSWk1WeVNrZHR4MGNQUUFEOXphQnJ0OXRidl9mQlNwNmNTdTdBZWlNYl9ORGdJMzVDWDZwUzBURktRQnJNME4zZVZ4cGZ6RVpTbjIwNmhxWVY4c2htcll6eEJCX2hMWG1UZnhlOEZrX1hxSW5Lc1huekZBcEh0bjRUc3VOUGF6OHJ5bncwcGJ6SGYtMzRwTW1HSlI5b1o5STV1QzcxLXJaWi1pN21WcHR0dmpUUXhiaXNTZGZEWlhnZmpmdFcxMDdpcXc?oc=5",
    "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-11-28"
-  },
-  {
-   "t": "Wyjazdy służą Aurum. Kolejna hala zdobyta przez gorzowian",
-   "l": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5QNjJCRHRtWmhxRG8yZEtxM3oyX0M0X2R1M3YwZHJDS1l1UW53UzhYMVdXbTRaN19LN0lYcWlaaXFOVWVHRWFwV1dSTldMdVV3Qk9pdEtuQkJLLXlYM2pRY203bXd3RnY2VWNWS2xYRWVFREp1YTZj?oc=5",
-   "s": "Telewizja Gorzów",
    "d": "2026-11-28"
   }
  ],
@@ -90,17 +90,17 @@
   ]
  },
  "lotto": {
-  "date": "2026-11-26",
+  "date": "2026-11-28",
   "games": [
    [
     "Lotto",
     [
-     5,
-     9,
-     15,
-     23,
-     43,
-     46
+     10,
+     11,
+     20,
+     25,
+     29,
+     37
     ],
     []
    ],
@@ -108,22 +108,22 @@
     "Lotto Plus",
     [
      5,
-     11,
+     8,
      15,
-     19,
-     32,
-     33
+     21,
+     25,
+     44
     ],
     []
    ],
    [
     "Mini Lotto",
     [
-     11,
-     14,
-     19,
-     25,
-     40
+     8,
+     12,
+     23,
+     27,
+     39
     ],
     []
    ],
@@ -145,13 +145,13 @@
     "Ekstra Pensja",
     [
      1,
-     9,
-     18,
-     29,
-     35
+     7,
+     11,
+     26,
+     27
     ],
     [
-     2
+     4
     ]
    ]
   ]
@@ -1150,13 +1150,6 @@
   },
   {
    "shop": "Dino",
-   "name": "Weekendowe okazje",
-   "from": "2026-11-27",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/dino/gazetka/539529/"
-  },
-  {
-   "shop": "Dino",
    "name": "Super oferty na świąteczne słodycze!",
    "from": "2026-11-26",
    "to": "2026-12-01",
@@ -1168,6 +1161,13 @@
    "from": "2026-11-26",
    "to": "2026-12-01",
    "url": "https://blix.pl/sklep/dino/gazetka/538503/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Herbaty & kawy - przegląd cen",
+   "from": "2026-11-26",
+   "to": "2026-12-01",
+   "url": "https://blix.pl/sklep/dino/gazetka/538671/"
   }
  ]
 }
