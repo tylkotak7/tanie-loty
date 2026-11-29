@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-29T10:14:06.293Z",
+ "updated": "2026-11-29T13:27:37.046Z",
  "news": [
   {
-   "t": "Tak mieszka Jarosław Kaczyński w Warszawie. Rodzinny dom na Żoliborzu jest pełen pamiątek i książek",
-   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNem9JckRlc2lYbUxWV1RTNU43dTZ2TVBvakJrYWcxSDJqRThzUnB2RWNrSlZmVDZjam92T29lNGhtdnZrdTVNSjJjWk41MTJHWUpfbXlObmNzZ2JldERYd2xUdXc5elp6SkdWUjFJNmpBdndVQ1Ita1ByYXBmQThNQ0RldVVvMVJOR1hKYmNTVno1N2lPWVhCVGxsZGwtQXVSMG9wYmZyc2Y?oc=5",
+   "t": "Tak teraz mieszka Jarosław Kaczyński w Warszawie. Rodzinny dom na Żoliborzu jest pełen pamiątek i książek",
+   "l": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS2NlVmRScENEVlN2c3lQdEMwNGpXeXVmN0lub2R4VVdfS2FwM2YxVDJEM01vX1hEdmo2ajZ5SW1ZeW1yQ1RxQkRaekNOV0FWMlVpekRHbWNpR2RUbE9wZkctVzNiWDlNamhTeXZHdlpXQ1Fybjd3OTctWFlKSjc2QTFjWFZfTU5wSlNObXlfNDR3dUtBdXFiZGlGWlAza1JsZGhXNC0zbw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-29"
   },
@@ -44,10 +44,10 @@
    "d": "2026-11-29"
   },
   {
-   "t": "Jakich warunków pogodowych można oczekiwać jutro (29.11)? Sprawdź prognozę dla Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPY1BIOS14S21LTXVfOXBiWGxhaE16NFBiR0F3V2FSZFNTbFp5YVA4bTFaSEd0VVBYenhOdmRIZnBCS3M1S05jVFU2aUhqMDJHUUFxUjhpY2g1cTVJNlpFVkppSUlsVlFBWXFYT0tCZl9vYXhfLUJOQzVUWU55Nmk4UGpnRHMzYkRsU2V4OTMyVlgzVms4M0xhUkJSSUdNTFVWWTNsQWswWHRKYWRSUGo5WkRZWklEZjVycVQ2RGFFbll4cmVPS3NfaTdB?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-11-28"
+   "t": "Śladami cystersów z Łekna i Wągrowca",
+   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaktnNGxsamZkSHRUWGRTMk1IUVotM3RlNlVrd0NHaUhqdmtpejBSWFFsOTBsZkNtazlHNHpZT3RWRlVDY183OHlvaHNucUNwU2VMcjNuZWVNbUg5WGZ0UW5kNUdwVXVkOW5CUXg4ZGYxSzIyYTFhOTVLTC1pbUNGVnVSeTZuRnVnUEVHWnlZRi1lLW94aHAwZ1RxUEU4Mzcx?oc=5",
+   "s": "Portal WRC",
+   "d": "2026-11-29"
   }
  ],
  "fuel": {
@@ -163,12 +163,6 @@
   ]
  },
  "cinema": [
-  {
-   "t": "Pikkuli i Świąteczny Renifer",
-   "d": "2026-11-29",
-   "h": "15:00",
-   "u": "https://www.bilety24.pl/kino/623-pikkuli-i-swiateczny-renifer-169277?id=1014257"
-  },
   {
    "t": "Struś Pędziwiatr i zemsta Kojota / Dubbing",
    "d": "2026-11-29",
@@ -1107,17 +1101,17 @@
   },
   {
    "shop": "Biedronka",
-   "name": "Produkty do Air Fryera - przegląd cen",
-   "from": "2026-11-27",
-   "to": "2026-11-30",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/539256/"
+   "name": "Od poniedziałku",
+   "from": "2026-11-30",
+   "to": "2026-12-05",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539604/"
   },
   {
    "shop": "Biedronka",
-   "name": "Zakupowe Inspiracje - produkty do domu i dodatki modowe",
-   "from": "2026-11-27",
-   "to": "2026-11-30",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/539061/"
+   "name": "Od poniedziałku, Z ladą tradycyjną",
+   "from": "2026-11-30",
+   "to": "2026-12-05",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539601/"
   },
   {
    "shop": "Netto",
