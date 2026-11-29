@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T22:06:33.074Z",
+ "updated": "2026-11-29T01:41:04.155Z",
  "news": [
   {
    "t": "Sprawdź, czy spadnie dzisiaj (28.11) śnieg w Wągrowcu. Prognoza pogody na najbliższe dni",
@@ -51,11 +51,11 @@
   }
  ],
  "fuel": {
-  "src": "autocentrum.pl, woj. wielkopolskie",
-  "pb95": 5.8,
-  "on": 7.36,
-  "lpg": 3.81,
-  "date": "2026-11-28",
+  "src": "autocentrum.pl, Polska",
+  "pb95": 5.73,
+  "on": 7.1,
+  "lpg": 3.91,
+  "date": "2026-11-29",
   "hist": [
    {
     "d": "2026-11-24",
@@ -86,6 +86,12 @@
     "pb95": 5.8,
     "on": 7.36,
     "lpg": 3.81
+   },
+   {
+    "d": "2026-11-29",
+    "pb95": 5.73,
+    "on": 7.1,
+    "lpg": 3.91
    }
   ]
  },
@@ -1052,24 +1058,17 @@
   },
   {
    "shop": "Kaufland",
-   "name": "Oferta Kaufland - SUPER SOBOTA",
-   "from": "2026-11-28",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/539190/"
-  },
-  {
-   "shop": "Lidl",
-   "name": "Oferta od czwartku",
+   "name": "Najlepsze promocje!",
    "from": "2026-11-26",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/lidl/gazetka/539577/"
+   "to": "2026-12-02",
+   "url": "https://blix.pl/sklep/kaufland/gazetka/538599/"
   },
   {
    "shop": "Lidl",
-   "name": "Black Weeks w Lidlu",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/lidl/gazetka/537810/"
+   "name": "Oferta od poniedziałku",
+   "from": "2026-11-30",
+   "to": "2026-12-02",
+   "url": "https://blix.pl/sklep/lidl/gazetka/539583/"
   },
   {
    "shop": "Lidl",
@@ -1080,10 +1079,17 @@
   },
   {
    "shop": "Lidl",
-   "name": "Katalog",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/lidl/gazetka/539517/"
+   "name": "Katalog zabawek",
+   "from": "2026-11-02",
+   "to": "2026-12-24",
+   "url": "https://blix.pl/sklep/lidl/gazetka/538041/"
+  },
+  {
+   "shop": "Lidl",
+   "name": "Rewolucja Cenowa!",
+   "from": "2026-09-16",
+   "to": "2026-12-31",
+   "url": "https://blix.pl/sklep/lidl/gazetka/539037/"
   },
   {
    "shop": "Biedronka",
@@ -1101,24 +1107,31 @@
   },
   {
    "shop": "Biedronka",
-   "name": "Od poniedziałku, Z ladą tradycyjną",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/538731/"
+   "name": "Produkty do Air Fryera - przegląd cen",
+   "from": "2026-11-27",
+   "to": "2026-11-30",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539256/"
   },
   {
    "shop": "Biedronka",
-   "name": "Od poniedziałku",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/538728/"
+   "name": "Zakupowe Inspiracje - produkty do domu i dodatki modowe",
+   "from": "2026-11-27",
+   "to": "2026-11-30",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539061/"
   },
   {
    "shop": "Netto",
    "name": "Gazetka Spożywcza",
-   "from": "2026-11-26",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/netto/gazetka/538377/"
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "url": "https://blix.pl/sklep/netto/gazetka/539349/"
+  },
+  {
+   "shop": "Netto",
+   "name": "Inspiracje tygodnia",
+   "from": "2026-11-30",
+   "to": "2026-12-06",
+   "url": "https://blix.pl/sklep/netto/gazetka/539352/"
   },
   {
    "shop": "Netto",
@@ -1129,17 +1142,10 @@
   },
   {
    "shop": "Netto",
-   "name": "Gazetka Spożywcza",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/netto/gazetka/537270/"
-  },
-  {
-   "shop": "Netto",
-   "name": "Inspiracje tygodnia",
-   "from": "2026-11-23",
-   "to": "2026-11-28",
-   "url": "https://blix.pl/sklep/netto/gazetka/537273/"
+   "name": "Katalog zabawek",
+   "from": "2026-11-05",
+   "to": "2026-12-23",
+   "url": "https://blix.pl/sklep/netto/gazetka/533970/"
   },
   {
    "shop": "Dino",
