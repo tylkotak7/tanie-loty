@@ -1,9 +1,15 @@
 {
- "updated": "2026-11-30T08:02:50.394Z",
+ "updated": "2026-11-30T10:43:04.714Z",
  "news": [
   {
    "t": "Brak deszczu w Wągrowcu przez następne 10 dni? Zobacz prognozy opadów do 10.12.2026",
    "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNa3dCWnVIWU92YThFb1lLMFZkOEF1bEhmdXFNVlNGZXZzOW5qcW0wNklLR1kyTFJRZGVQVGl5c2UzaXZhRGhKamNXNjgtNjlWd1pCb2t6Y2k2XzlkWDVWZkF6X0RTSGl3R2JlX3EydVBwWjFUaFFBNXpFdXRsRldsbDNuVDhzdGlDVWVuVzlwVjBueFZIc3M4bnZtVFhub0QyUm5mcTZCRnBzRF9kRFZ3RHUtaGtfLXJGZlVXZlhCU2czVkdjb1djU3pJc3c?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Eksperci wyznaczyli kierunki zmian dla rynku pracy na kolejną dekadę - relacja z X Kongresu Gospodarki Senioralnej",
+   "l": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNUVJMWlN3SDczQW1JRDNOMmtpSHdXV29CMy1ERTI2S0E2b0tWRldMRmJiQ0V1cV81aDVzZjdDdmJJdzljdTVGU2YySC1tNXR6UGhZSm13NmZBQ1M2VlhPVmw5dXZlWG9kZFlqQlhRSXFQaGtaTXZhaTZ6NUZucDRUdFBlamE4Slg5aUhxcThSRjJLOXNyc093THBaa3NhM1ctTEloMkUxUDBtT2o0NzhrbmNPeDZMS3N3RDRYbFIyLU5YZ0VLT2NZZGJmMkdXSjZUTnN0NTBsaTVHLVBPd1JtQWlIaG9XOU42ckVMM1NON2VDSjU3?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-30"
   },
@@ -34,12 +40,6 @@
   {
    "t": "Najlepsza owsianka na świecie w Wągrowcu",
    "l": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd1BkdHMzdk1ZUjhTTUhwbW5mcWVMcmFGel9tVTV2ZHB1UGVVV01mUjdQajc0N09SUG1QOFpUeTN4bmVKNHBldEZyTHQ0c2E3QllkQmdrVmt6MEhBNEJSZzBpZlRYVW1TNWsxdkRtUEtiZ2tVc3J3NGtHdVZnbEtRcXNnNA?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Jestem Rocky w Wągrowcu",
-   "l": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nRnM0a0hRU1RoQlRnT1B6eGt2VW9PMjFhcWFnT1h3LTlqZ3g2eTFBVktIbmZVNE9pZmNwekdCSGNTUEoxMlFTUkVYSkFlTFFtZHliWWZ0SHNfSkpKajc2cXg3UVl1Q29sM2E1cQ?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-30"
   },
@@ -1045,7 +1045,7 @@
    "name": "Oferta od poniedziałku",
    "from": "2026-11-30",
    "to": "2026-12-02",
-   "url": "https://blix.pl/sklep/lidl/gazetka/539583/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/539664/"
   },
   {
    "shop": "Lidl",
@@ -1066,14 +1066,14 @@
    "name": "Od poniedziałku",
    "from": "2026-11-30",
    "to": "2026-12-05",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/539604/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539670/"
   },
   {
    "shop": "Biedronka",
    "name": "Od poniedziałku, Z ladą tradycyjną",
    "from": "2026-11-30",
    "to": "2026-12-05",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/539601/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/539685/"
   },
   {
    "shop": "Biedronka",
