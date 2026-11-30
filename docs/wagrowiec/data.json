@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:30:25.373Z",
+ "updated": "2026-11-30T22:27:19.845Z",
  "news": [
   {
    "t": "250 tys. polskich firm współpracuje z ORLENEM. Od stacji paliw po farmy na Bałtyku",
@@ -17,12 +17,6 @@
    "t": "Przyjechał po kebab, miał ponad 1,6 promila",
    "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVDhmRV92eUVIZzd2YXZpWko3LXBZRHdia0VuSGxVUXRfdmdNdWwwRWREd3NNVm0wY3NMR3BUeldseC0wbnBPVW9ockFIMU1HN0dpSW91YWVHZGw2eFZDTHh6U3ZsZmtGUWdBUnh4ZFJfT2tfWTE4SllaZ01uX3pEMkRkZENHby1PR3RuT2M3d0tvdXh1N0VUTkFqaTZwR0VlMFo5Tm0tY3E?oc=5",
    "s": "Portal WRC",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "To miejsce w Poznaniu uchodziło za kultowe. Przez lata wszyscy przyjeżdżali tu na zakupy! Zobacz wyjątkowe zdjęcia",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOU2h6b1VYVWtiRUFRZUVIZkJ2N2VKYUNyRl8xS0dBWmM4YjlUVl9tT1RfbVY2dDM4X29TMzdtNVRBOVFDSjItSU0yMEtQelU0SnZ5VFcxdDJVREpCQjJfT1RVUjR0bnByUlFwT0tVT0MxWVlqbmVEVUM1bkc0VWlJYkUxS2lrRTA5TU5DSXdTbDctM2E1MVRLdFU2RzJZX1hmdWc?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-30"
   },
   {
@@ -46,6 +40,12 @@
   {
    "t": "Najładniejsze trasy rowerowe w okolicy Wągrowca",
    "l": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMEpBek1nTjNjcDl0eERaQ2xSRWRrWDFoSnk5OFFEOTY4cGwxektMcWRZWTRPV0pkZ0hGSVY0Um1EZXd2bmdyQTJuRXVqRDVPaXNqWEk2ODhKRVNuNGFCc0lMVjF1T1d6aE9OQW40NWp4X1pvX1FwNkc3WTlKendkTmtIaXpwNGwtSWxKTmd2YUdqM1MyUEIxM1JjOHdhYUQyekFweVVBMVBPTEZsUlUyMkxMQkhDVWZwc1FLNUM4a29TLVFYWHVncU5RdE9USkwzX09z?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-11-30"
+  },
+  {
+   "t": "Co czeka mieszkańców w tygodniu od 1 grudnia w Wągrowcu? Sprawdź przewidywania",
+   "l": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYmo0MFBrOXRhb3ZvbXNfbkJibkVZbVYzUjU3V3JONGxmU0Y2MS1sbEtHWndjeEpRYmtBZTk1TFdSVnNISmhZVm5YdEJrNWFKU0pmQ1VPa2gwd2ZoX2lWS3l4YmhPeldkcEdrZl9KWXFRVWRNbXgwSlA0WXZYSFotX0U5dnZtbjQ3UXlnbUY2Q1E5NDgxdVUtZzAwRjRpZTV6eVY4RFhodE9qaERYelhMRUlVSGhVUkQ5SmRKN05nazhXaHdDVXM0eGRmZklDTEZuZnlzM1YwNHNqeVdYUEdXdzRfcVdzTnJobXBtMlZHOGFfUQ?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-11-30"
   }
@@ -131,10 +131,10 @@
    [
     "Mini Lotto",
     [
-     6,
-     7,
-     12,
-     23,
+     3,
+     21,
+     22,
+     29,
      36
     ],
     []
@@ -156,11 +156,11 @@
    [
     "Ekstra Pensja",
     [
-     1,
-     2,
-     14,
+     4,
+     11,
+     15,
      22,
-     35
+     32
     ],
     [
      2
