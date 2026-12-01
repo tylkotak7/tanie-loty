@@ -4,142 +4,218 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moje apki i gry</title>
-<meta name="description" content="Zbiór moich apek i gier — otwórz albo udostępnij znajomym.">
-<meta name="theme-color" content="#0a0e1a">
+<meta name="description" content="Zbiór moich apek i gier: disc golf, darts, tanie loty, Dziś w Wągrowcu, sygnały.">
+<meta name="theme-color" content="#121314">
 <meta property="og:title" content="Moje apki i gry">
 <meta property="og:description" content="Disc golf, darts, tanie loty, Dziś w Wągrowcu i więcej.">
-<link rel="icon" href="../wagrowiec/icon-192.png">
+<meta property="og:image" content="img/discgolf.jpg">
+<link rel="icon" href="img/ic-discgolf.png">
 <style>
-:root{--bg:#0a0e1a;--card:rgba(23,30,48,.72);--line:rgba(255,255,255,.08);--tx:#eef2f8;--mu:#93a0b4;--ac:#7cb4ff;color-scheme:dark}
+:root{--bg:#121314;--sf:#1f2023;--sf2:#2b2d31;--tx:#f1f1f1;--mu:#a3a6ad;--ac:#a8c7fa;--act:#0b1d3a;--red:#e60023;color-scheme:dark}
+@media (prefers-color-scheme:light){:root{--bg:#fff;--sf:#efefef;--sf2:#e2e2e2;--tx:#111;--mu:#62646b;--ac:#0b57d0;--act:#fff;color-scheme:light}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{margin:0}
-body{background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh;overflow-x:hidden}
-.bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.bgfx i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.45;animation:fl 18s ease-in-out infinite alternate}
-.bgfx i:nth-child(1){width:420px;height:420px;left:-120px;top:-140px;background:#2b4fd8}
-.bgfx i:nth-child(2){width:360px;height:360px;right:-120px;top:120px;background:#7b2fd1;animation-delay:-6s}
-.bgfx i:nth-child(3){width:340px;height:340px;left:20%;bottom:-180px;background:#0f8f7a;animation-delay:-12s;opacity:.3}
-@keyframes fl{to{transform:translate(40px,30px) scale(1.12)}}
-@media (prefers-reduced-motion:reduce){.bgfx i{animation:none}}
-main{max-width:980px;margin:0 auto;padding:calc(28px + env(safe-area-inset-top,0px)) 16px 48px}
-
-.hero{display:flex;align-items:center;gap:16px;margin-bottom:22px}
-.av{flex:none;width:64px;height:64px;border-radius:20px;background:conic-gradient(from 200deg,#5b8cff,#b36bff,#2dd4bf,#5b8cff);display:grid;place-items:center;box-shadow:0 10px 30px rgba(91,140,255,.35)}
-.av span{width:56px;height:56px;border-radius:17px;background:#0f1424;display:grid;place-items:center;font-weight:800;font-size:22px;letter-spacing:-.02em}
-h1{font-size:clamp(26px,6vw,36px);line-height:1.1;margin:0;letter-spacing:-.02em;background:linear-gradient(90deg,#fff,#b9cdfa);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{color:var(--mu);margin:4px 0 0;font-size:15px}
-.stats{display:flex;gap:8px;margin:0 0 18px;flex-wrap:wrap}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 14px;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.stat b{font-size:18px;margin-right:4px}.stat{color:var(--mu);font-size:13px}.stat b{color:var(--tx)}
-.share-all{margin-left:auto;background:linear-gradient(135deg,#5b8cff,#8b5cf6);color:#fff;border:0;border-radius:14px;padding:8px 14px;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
-
-.bar{position:sticky;top:0;z-index:5;padding:10px 0;margin:0 0 8px}
-.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:99px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.tabs button{background:none;color:var(--mu);border:0;border-radius:99px;padding:7px 16px;font:inherit;font-size:14px;cursor:pointer;transition:.2s}
-.tabs button.on{background:#fff;color:#0a0e1a;font-weight:700}
-
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.it{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);transition:transform .2s,border-color .2s,box-shadow .2s;animation:in .45s both}
-.it:hover{transform:translateY(-4px);border-color:rgba(255,255,255,.18);box-shadow:0 18px 40px rgba(0,0,0,.35)}
-@keyframes in{from{opacity:0;transform:translateY(12px)}}
-.ban{position:relative;height:120px;background:var(--g);display:flex;align-items:center;justify-content:center;overflow:hidden;text-decoration:none}
-.ban:before{content:"";position:absolute;inset:0;background:radial-gradient(160px 90px at 80% 0,rgba(255,255,255,.35),transparent 70%),repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 14px)}
-.ban svg{position:relative;width:72px;height:72px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35));transition:transform .3s}
-.it:hover .ban svg{transform:scale(1.08) rotate(-4deg)}
-.new{position:absolute;top:10px;left:10px;background:#fff;color:#111;font-size:11px;font-weight:800;letter-spacing:.06em;padding:3px 8px;border-radius:99px}
-.tg{position:absolute;top:10px;right:10px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#fff;background:rgba(0,0,0,.28);border-radius:99px;padding:3px 9px;backdrop-filter:blur(6px)}
-.bd{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
-.bd b{font-size:18px;letter-spacing:-.01em}
-.bd p{margin:4px 0 12px;color:var(--mu);font-size:14px;flex:1}
-.act{display:flex;gap:6px;flex-wrap:wrap}
-.act a,.act button{font:inherit;font-size:13px;border:0;border-radius:12px;padding:8px 12px;cursor:pointer;text-decoration:none;transition:filter .15s}
-.act a:hover,.act button:hover{filter:brightness(1.15)}
-.act .go{background:#fff;color:#0a0e1a;font-weight:700;flex:1;text-align:center}
-.act .sh,.act .sub{background:rgba(255,255,255,.08);color:var(--tx)}
-
-.tip{margin-top:26px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;color:var(--mu);font-size:14px;display:flex;gap:12px;align-items:center}
-.tip span{font-size:22px}
-footer{color:var(--mu);font-size:12px;text-align:center;margin-top:20px;opacity:.7}
-.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#fff;color:#0a0e1a;padding:10px 16px;border-radius:99px;font-weight:600;font-size:14px;opacity:0;transition:.25s;pointer-events:none}
+body{background:var(--bg);color:var(--tx);font:16px/1.35 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
+button{font:inherit;color:inherit}
+.top{position:sticky;top:0;z-index:20;background:var(--bg);padding:calc(10px + env(safe-area-inset-top,0px)) 12px 8px}
+.srow{display:flex;gap:10px;align-items:center;max-width:1400px;margin:0 auto}
+.logo{flex:none;width:40px;height:40px;border-radius:50%;background:var(--red);display:grid;place-items:center;color:#fff;font-weight:900;font-size:19px;letter-spacing:-.04em}
+.search{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:var(--sf);border-radius:99px;padding:0 6px 0 16px;height:46px}
+.search svg{flex:none;opacity:.7}
+.search input{flex:1;min-width:0;border:0;background:none;color:var(--tx);font:inherit;font-size:16px;outline:none;height:100%}
+.search input::placeholder{color:var(--mu)}
+.clr{border:0;background:none;width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:20px;color:var(--mu)}
+.clr[hidden]{display:none}
+.shb{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--sf);cursor:pointer;display:grid;place-items:center}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:10px 0 2px;max-width:1400px;margin:0 auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;display:flex;align-items:center;gap:8px;border:0;background:var(--sf);border-radius:14px;padding:5px 14px 5px 5px;cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap}
+.chip.txt{padding:9px 16px}
+.chip img,.chip i{width:32px;height:32px;border-radius:10px;object-fit:cover;display:grid;place-items:center;font-style:normal;font-size:17px;background:var(--sf2)}
+.chip.on{background:var(--tx);color:var(--bg)}
+.chip.on i{background:rgba(128,128,128,.3)}
+.hello{max-width:1400px;margin:6px auto 0;padding:0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.hello h1{font-size:22px;margin:0;letter-spacing:-.01em}
+.hello span{color:var(--mu);font-size:14px}
+.grid{display:flex;gap:10px;padding:10px 10px 40px;max-width:1400px;margin:0 auto;align-items:flex-start}
+.col{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
+.pin{cursor:pointer;animation:in .4s both}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.pim{position:relative;border-radius:18px;overflow:hidden;background:var(--sf);transition:filter .2s}
+.pim img{display:block;width:100%;height:auto}
+.pin:hover .pim{filter:brightness(.88)}
+.pin:active .pim{transform:scale(.985)}
+.new{position:absolute;left:10px;top:10px;background:#fff;color:#111;font-size:11px;font-weight:800;padding:4px 9px;border-radius:99px;letter-spacing:.04em}
+.pf{display:flex;gap:6px;align-items:flex-start;padding:7px 4px 0}
+.pf div{flex:1;min-width:0}
+.pt{font-size:15px;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ps{font-size:13px;color:var(--mu);margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bm{flex:none;border:0;background:none;width:34px;height:34px;margin:-4px -4px 0 0;border-radius:50%;cursor:pointer;display:grid;place-items:center;color:var(--tx)}
+.bm.on svg{fill:currentColor}
+.empty{color:var(--mu);text-align:center;padding:40px 20px;width:100%}
+/* plakaty (infografiki) */
+.pos{padding:18px 16px;color:#1d1d1f;background:#f6f1e7;min-height:200px}
+.pos h3{margin:0 0 4px;font-size:23px;line-height:1.05;font-weight:900;letter-spacing:-.02em;text-transform:uppercase}
+.pos small{display:block;font-size:11px;opacity:.7;margin-bottom:12px}
+.pos ul{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.pos li{display:flex;gap:8px;align-items:center;background:#fff;border-radius:10px;padding:7px 9px;font-size:12.5px;font-weight:600;box-shadow:0 1px 0 rgba(0,0,0,.06)}
+.pos li b{flex:none;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:14px;background:var(--c,#ffe08a)}
+.pos.dark{background:linear-gradient(160deg,#0f2b1c,#14532d 60%,#3f6212);color:#fff}
+.pos.dark li{background:rgba(255,255,255,.1);color:#fff;box-shadow:none}
+.pos.blue{background:linear-gradient(160deg,#1e3a8a,#4f46e5);color:#fff}
+.pos.blue li{background:rgba(255,255,255,.14);color:#fff;box-shadow:none}
+.pos .ft{margin-top:12px;font-size:11px;font-weight:700;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
+/* podgląd pinu jak na screenie */
+.dv{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);overscroll-behavior:contain}
+.dv.on{transform:none}
+.dbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 12px;background:var(--bg)}
+.dbar img,.dbar i{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover;background:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
+.dbar b{flex:1;font-size:20px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dbar button{flex:none;border:0;background:none;width:44px;height:44px;border-radius:50%;cursor:pointer;display:grid;place-items:center}
+.dimg{max-width:640px;margin:0 auto;background:var(--sf)}
+.dimg img{display:block;width:100%;height:auto}
+.dimg .pos{min-height:0;border-radius:0}
+.dbody{max-width:640px;margin:0 auto;padding:20px 16px 8px}
+.dhead{display:flex;align-items:center;gap:14px}
+.dhead h2{flex:1;margin:0;font-size:26px;line-height:1.2;font-weight:500}
+.visit{flex:none;display:flex;align-items:center;gap:6px;background:var(--ac);color:var(--act);border-radius:99px;padding:14px 22px;font-size:19px;font-weight:600;text-decoration:none}
+.dd{color:var(--mu);font-size:15px;margin:12px 0 0}
+.dbtns{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0 8px}
+.dbtns button{display:flex;align-items:center;justify-content:center;gap:10px;border:0;background:var(--sf2);border-radius:99px;height:56px;font-size:18px;font-weight:500;cursor:pointer}
+.dbtns button.on{background:var(--red);color:#fff}
+.dbtns button.on svg{fill:#fff}
+.subs{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 0}
+.subs a{background:var(--sf);color:var(--tx);text-decoration:none;border-radius:99px;padding:8px 14px;font-size:14px;font-weight:600}
+.more{max-width:1400px;margin:10px auto 0;padding:0 16px;font-size:18px;font-weight:700}
+.dots{display:flex;justify-content:center;gap:8px;padding:6px 0 18px}
+.dots i{width:9px;height:9px;border-radius:99px;background:var(--sf2)}
+.dots i.on{width:34px;background:var(--mu)}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:var(--tx);color:var(--bg);padding:12px 18px;border-radius:99px;font-weight:600;font-size:14px;opacity:0;transition:.25s;pointer-events:none;z-index:60}
 .toast.on{opacity:1;transform:translate(-50%,0)}
+@media (min-width:900px){.grid{gap:16px;padding:16px 24px 48px}.col{gap:18px}.top{padding-left:24px;padding-right:24px}}
 </style>
 </head>
 <body>
-<div class="bgfx"><i></i><i></i><i></i></div>
-<main>
-  <header class="hero">
-    <div class="av"><span>T7</span></div>
-    <div>
-      <h1>Moje apki i gry</h1>
-      <p class="lead">Wszystko, co zrobiłem. Kliknij, żeby zagrać, albo wyślij link znajomym.</p>
-    </div>
-  </header>
-  <div class="stats">
-    <div class="stat"><b id="nA">0</b>apek</div>
-    <div class="stat"><b id="nG">0</b>gier</div>
-    <button class="share-all" id="shareAll" type="button">Udostępnij stronę</button>
+<header class="top">
+  <div class="srow">
+    <div class="logo" aria-hidden="true">T7</div>
+    <label class="search">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" placeholder="Szukaj w moich apkach i grach" autocomplete="off" aria-label="Szukaj">
+      <button class="clr" id="clr" type="button" hidden aria-label="Wyczyść">✕</button>
+    </label>
+    <button class="shb" id="shareAll" type="button" aria-label="Udostępnij stronę"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
   </div>
-  <div class="bar"><div class="tabs" id="tabs"><button data-k="" class="on">Wszystko</button><button data-k="gra">Gry</button><button data-k="apka">Apki</button></div></div>
-  <div class="grid" id="grid"></div>
-  <div class="tip"><span>📲</span><div>Na telefonie otwórz apkę i wybierz w menu przeglądarki <b style="color:var(--tx)">„Dodaj do ekranu głównego”</b> — będzie działać jak zwykła aplikacja.</div></div>
-  <footer>Nowe apki dopisuje się w jednym miejscu w kodzie tej strony (lista APPS).</footer>
-</main>
+  <nav class="chips" id="chips" aria-label="Filtry"></nav>
+</header>
+<div class="hello"><h1>Moje apki i gry</h1><span id="cnt"></span></div>
+<main class="grid" id="grid"></main>
+
+<section class="dv" id="dv" aria-modal="true" role="dialog" aria-label="Podgląd">
+  <div class="dbar"><span id="dic"></span><b id="dsrc"></b><button id="dshare2" type="button" aria-label="Udostępnij"><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2.2"/><circle cx="12" cy="12" r="2.2"/><circle cx="12" cy="19" r="2.2"/></svg></button><button id="dx" type="button" aria-label="Zamknij"><svg width="28" height="28" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <div class="dimg" id="dimg"></div>
+  <div class="dbody">
+    <div class="dhead"><h2 id="dt"></h2><a class="visit" id="dgo" href="#">Odwiedź <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></a></div>
+    <p class="dd" id="dd"></p>
+    <div class="subs" id="dsub"></div>
+    <div class="dbtns"><button id="dsh" type="button"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>Udostępnij</button><button id="dsv" type="button"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg><span>Zapisz</span></button></div>
+  </div>
+  <div class="more">Więcej do odkrycia</div>
+  <main class="grid" id="grid2"></main>
+</section>
 <div class="toast" id="toast">Skopiowano link ✓</div>
+
 <script>
-// Ikony (SVG) — klucz z pola ic w liście APPS.
-var IC = {
-  disc:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 6v10"/><ellipse cx="32" cy="18" rx="16" ry="4"/><path d="M18 19l6 13M46 19l-6 13M26 19l2 13M38 19l-2 13"/><path d="M20 32h24l-3 8H23z" fill="rgba(255,255,255,.25)"/><path d="M32 40v16M22 58h20"/></svg>',
-  dart:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3"><circle cx="30" cy="34" r="22"/><circle cx="30" cy="34" r="14"/><circle cx="30" cy="34" r="6" fill="rgba(255,255,255,.35)"/><path d="M30 34L54 10" stroke-linecap="round"/><path d="M50 8l6 0 0 6-4 0z" fill="#fff"/></svg>',
-  sun:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><circle cx="24" cy="24" r="9" fill="rgba(255,220,120,.6)"/><path d="M24 6v4M24 38v4M6 24h4M38 24h4M11 11l3 3M34 34l3 3M11 37l3-3M37 11l-3 3"/><path d="M22 52h26a9 9 0 0 0 0-18 13 13 0 0 0-25 4 7 7 0 0 0-1 14z" fill="rgba(255,255,255,.3)"/></svg>',
-  plane:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round"><path d="M8 34l48-22-14 42-9-15-17-1z" fill="rgba(255,255,255,.25)"/><path d="M33 39l23-27"/></svg>',
-  chart:'<svg viewBox="0 0 64 64" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M8 56h48"/><path d="M16 40v-10M16 46v-4M28 34v-16M28 40v-4M40 42v-12M40 48v-4M52 26v-16M52 32v-4"/><rect x="13" y="30" width="6" height="12" rx="1" fill="rgba(255,255,255,.3)"/><rect x="25" y="18" width="6" height="18" rx="1" fill="rgba(255,255,255,.3)"/><rect x="37" y="30" width="6" height="14" rx="1" fill="rgba(255,255,255,.3)"/><rect x="49" y="10" width="6" height="18" rx="1" fill="rgba(255,255,255,.3)"/></svg>'
+// ====== APKI I GRY ======
+// Żeby dodać nową apkę: dopisz ją do APPS, a jej kafelki (zrzut ekranu lub plakat) do PINS.
+var APPS = {
+  disc:{n:'Disc Golf', typ:'gra', ic:'img/ic-discgolf.png', url:'https://tylkotak7.github.io/discgolf/', go:'Graj'},
+  dart:{n:'Darts', typ:'gra', ic:'img/ic-darts.png', url:'https://tylkotak7.github.io/darts/', go:'Graj'},
+  wag: {n:'Dziś w Wągrowcu', typ:'apka', ic:'img/ic-wagrowiec.png', url:'../wagrowiec/'},
+  loty:{n:'Tanie loty', typ:'apka', ic:'img/ic-loty.png', url:'../'},
+  syg: {n:'Sygnały', typ:'apka', ic:'img/ic-sygnaly.png', url:'../sygnaly/', sub:[['Kokpit','../sygnaly/kokpit.html'],['HUD','../sygnaly/hud.html']]}
 };
-// Żeby dodać apkę lub grę, dopisz jeden wpis do tej listy.
-// typ: 'gra' albo 'apka'. url: adres względny (w tym repo) albo pełny link. nowe:true = plakietka NOWE.
-var APPS = [
-  {n:'Disc Golf', typ:'gra', ic:'disc', nowe:true, g:'linear-gradient(150deg,#14532d,#16a34a 55%,#a3e635)', url:'https://tylkotak7.github.io/discgolf/',
-   d:'Rzuć dyskiem do kosza! Pola Złotów, Międzybłocie, WRC Street, kariera i ranking online.'},
-  {n:'Darts', typ:'gra', ic:'dart', nowe:true, g:'linear-gradient(150deg,#7f1d1d,#dc2626 55%,#f59e0b)', url:'https://tylkotak7.github.io/darts/',
-   d:'Licznik do darta: 501, Szanghaj, do 4 graczy, gra online, głos i statystyki na tarczy.'},
-  {n:'Dziś w Wągrowcu', typ:'apka', ic:'sun', g:'linear-gradient(150deg,#1d4ed8,#6a3fd1)', url:'../wagrowiec/',
-   d:'Pogoda, powietrze, ceny paliw, odbiór śmieci, pociągi do Poznania, Lotto, budżet i notatki.'},
-  {n:'Tanie loty', typ:'apka', ic:'plane', g:'linear-gradient(150deg,#0e7490,#14b8a6 55%,#86efac)', url:'../',
-   d:'Okazje lotnicze z Poznania, Wrocławia, Warszawy i Gdańska.'},
-  {n:'Sygnały', typ:'apka', ic:'chart', g:'linear-gradient(150deg,#78350f,#ea580c 55%,#facc15)', url:'../sygnaly/',
-   d:'Sygnały wejścia na BTC, ETH, złoto i ropę na 15m, 1h i 4h.',
-   sub:[['Kokpit','../sygnaly/kokpit.html'],['HUD','../sygnaly/hud.html']]}
+// img: [plik, szerokość, wysokość]  albo  poster: HTML plakatu
+var PINS = [
+  {id:'dg1', a:'disc', nowe:1, img:['img/discgolf.jpg',480,689], t:'Disc Golf PL: rzuć dyskiem do kosza na prawdziwych polach',
+   d:'Pola Złotów, Nowe Międzybłocie, Luboń i WRC Street w Wągrowcu. Kariera, puchary, własny bag dysków i ranking online ze znajomymi.'},
+  {id:'dt1', a:'dart', nowe:1, img:['img/darts.jpg',480,467], t:'Darts: licznik do 501, 301 i Szanghaju',
+   d:'Do 4 graczy, double out, sety i legi, gra online na kilku telefonach, głos i statystyki trafień na tarczy.'},
+  {id:'wg1', a:'wag', img:['img/wagrowiec.jpg',480,689], t:'Dziś w Wągrowcu: pogoda, śmieci i pociągi w jednym miejscu',
+   d:'Pogoda godzina po godzinie, karta „Na dziś”, odbiór śmieci, pociągi do Poznania, wiadomości z miasta. Działa jak apka na telefonie.'},
+  {id:'dgp', a:'disc', poster:'<div class="pos dark"><h3>8 pól disc golfa</h3><small>Wielkopolska w jednej grze</small><ul><li><b style="--c:#a3e635">1</b>Złotów 12 · las</li><li><b style="--c:#a3e635">2</b>Złotów 22 · mando</li><li><b style="--c:#a3e635">3</b>Nowe Międzybłocie</li><li><b style="--c:#a3e635">4</b>Luboń · Lasek Majoński</li><li><b style="--c:#a3e635">5</b>Nowy Luboń</li><li><b style="--c:#a3e635">6</b>WRC Street · Wągrowiec</li><li><b style="--c:#a3e635">7</b>Świetlista noc</li><li><b style="--c:#a3e635">8</b>Twoje własne mapki</li></ul><div class="ft">🥏 Disc Golf PL</div></div>',
+   t:'8 pól disc golfa z Wielkopolski w jednej grze', d:'Od leśnego Złotowa po nocne pole ze świecącymi dyskami. Możesz też zbudować własną mapkę.'},
+  {id:'lt1', a:'loty', img:['img/loty.jpg',480,738], t:'Tanie loty z Poznania i innych lotnisk w Polsce',
+   d:'Okazja tygodnia, loty do Tajlandii, filtry ceny i długości wyjazdu. Poznań, Wrocław, Warszawa, Gdańsk i więcej.'},
+  {id:'wgp', a:'wag', poster:'<div class="pos"><h3>6 rzeczy, które apka zrobi za Ciebie</h3><small>Dziś w Wągrowcu</small><ul><li><b>🗑️</b>Przypomni o śmieciach</li><li><b style="--c:#bfe3ff">🚆</b>Pokaże najbliższy pociąg</li><li><b style="--c:#ffd0c2">🏷️</b>Znajdzie najtańsze masło</li><li><b style="--c:#d7f5c4">⛽</b>Sprawdzi ceny paliw</li><li><b style="--c:#e8d4ff">🎬</b>Powie, co grają w kinie</li><li><b style="--c:#ffe9a8">🎲</b>Wylosuje obiad i weekend</li></ul><div class="ft">📍 Wągrowiec</div></div>',
+   t:'6 rzeczy, które Dziś w Wągrowcu zrobi za Ciebie', d:'Śmieci, pociągi, promocje ze wszystkich gazetek, paliwa, kino i pomysły na obiad. Wszystko odświeża się samo.'},
+  {id:'sg2', a:'syg', img:['img/kokpit.jpg',480,689], t:'Kokpit sygnałów: radar instrumentów i strategii', d:'Neonowy widok sygnałów dla BTC, złota, ropy i ETH. Obracasz sieć palcem.', go:'../sygnaly/kokpit.html'},
+  {id:'dg2', a:'disc', img:['img/discgolf2.jpg',480,516], t:'Twój bag dysków i jak lata dysk', d:'Wybierz firmę dysków, sprawdź lot putterem, midrangem i driverem: hyzer, anhyzer, flex.'},
+  {id:'wg2', a:'wag', img:['img/wagrowiec-miasto.jpg',480,664], t:'Promocje ze wszystkich gazetek: Kaufland, Lidl, Biedronka, Netto, Dino',
+   d:'Wyszukiwarka ok. 3000 produktów z gazetek, najtańsze ceny dla Twojej listy zakupów i średnie ceny paliw.'},
+  {id:'sg1', a:'syg', img:['img/sygnaly.jpg',480,406], t:'Sygnały wejścia na 15m, 1h i 4h', d:'Kilka strategii do wyboru: momentum, trend EMA+RSI, wybicia, kombo i odbicia od Bollingera.'},
+  {id:'hp', a:'wag', poster:'<div class="pos blue"><h3>Apka na ekranie telefonu w 3 krokach</h3><small>Działa dla każdej apki z tej strony</small><ul><li><b style="--c:rgba(255,255,255,.25)">1</b>Otwórz apkę w Chrome lub Safari</li><li><b style="--c:rgba(255,255,255,.25)">2</b>Menu ⋮ albo Udostępnij ⬆️</li><li><b style="--c:rgba(255,255,255,.25)">3</b>„Dodaj do ekranu głównego”</li></ul><div class="ft">📲 Gotowe, ikona jak w sklepie</div></div>',
+   t:'Jak dodać apkę na ekran telefonu', d:'Na Androidzie: menu ⋮ w Chrome i „Dodaj do ekranu głównego”. Na iPhonie: przycisk Udostępnij w Safari i „Do ekranu początkowego”.'},
+  {id:'sg3', a:'syg', img:['img/hud.jpg',480,369], t:'HUD: tylko kiedy wejść, SL i TP', d:'Najprostszy widok sygnałów: kierunek, stop loss i take profit, bez zbędnych wykresów.', go:'../sygnaly/hud.html'}
 ];
-var grid=document.getElementById('grid'),flt='',toast=document.getElementById('toast');
-function abs(u){return new URL(u,location.href).href}
+
+// ====== LOGIKA ======
+var $=function(i){return document.getElementById(i)};
+var grid=$('grid'),q=$('q'),flt='all',saved=[],cur=null;
+try{saved=JSON.parse(localStorage.getItem('apki-saved'))||[]}catch(e){}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-document.getElementById('nA').textContent=APPS.filter(function(a){return a.typ==='apka'}).length;
-document.getElementById('nG').textContent=APPS.filter(function(a){return a.typ==='gra'}).length;
-function render(){
-  var h='',k=0;
-  APPS.forEach(function(a,i){
-    if(flt&&a.typ!==flt)return;
-    h+='<div class="it" style="animation-delay:'+(k++*60)+'ms">'+
-      '<a class="ban" href="'+esc(a.url)+'" style="--g:'+a.g+'" aria-label="'+esc(a.n)+'">'+(IC[a.ic]||'')+
-      (a.nowe?'<span class="new">NOWE</span>':'')+'<span class="tg">'+(a.typ==='gra'?'🎮 gra':'📱 apka')+'</span></a>'+
-      '<div class="bd"><b>'+esc(a.n)+'</b><p>'+esc(a.d)+'</p>'+
-      '<div class="act"><a class="go" href="'+esc(a.url)+'">'+(a.typ==='gra'?'Graj':'Otwórz')+'</a>'+
-      (a.sub||[]).map(function(s){return '<a class="sub" href="'+esc(s[1])+'">'+esc(s[0])+'</a>'}).join('')+
-      '<button class="sh" data-i="'+i+'" type="button">Udostępnij</button></div></div></div>';
-  });
-  grid.innerHTML=h||'<p class="lead">Nic tu jeszcze nie ma.</p>';
-}
-function share(title,text,u){
-  if(navigator.share){navigator.share({title:title,text:text,url:u}).catch(function(){});return}
-  function ok(){toast.classList.add('on');setTimeout(function(){toast.classList.remove('on')},1600)}
-  try{navigator.clipboard.writeText(u).then(ok,function(){prompt('Skopiuj link:',u)})}catch(x){prompt('Skopiuj link:',u)}
-}
-grid.onclick=function(e){
-  var i=e.target.getAttribute('data-i');if(i===null)return;
-  var a=APPS[+i];share(a.n,a.d,abs(a.url));
-};
-document.getElementById('shareAll').onclick=function(){share('Moje apki i gry','Zobacz moje apki i gry:',location.href.split('#')[0])};
-[].forEach.call(document.querySelectorAll('#tabs button'),function(b){b.onclick=function(){flt=b.getAttribute('data-k');[].forEach.call(document.querySelectorAll('#tabs button'),function(x){x.classList.toggle('on',x===b)});render()}});
-render();
+function abs(u){return new URL(u,location.href).href}
+function norm(s){return String(s).toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[̀-ͯ]/g,'')}
+var BM='<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4.5L6 21z"/></svg>';
+function ncols(){var w=innerWidth;return w>=1200?5:w>=900?4:w>=600?3:2}
+function pinHTML(p,k){var a=APPS[p.a],on=saved.indexOf(p.id)>=0;
+  var im=p.img?'<img src="'+p.img[0]+'" width="'+p.img[1]+'" height="'+p.img[2]+'" loading="lazy" alt="'+esc(p.t)+'">':p.poster;
+  return '<div class="pin" data-id="'+p.id+'" style="animation-delay:'+(k*45)+'ms"><div class="pim">'+im+(p.nowe?'<span class="new">NOWE</span>':'')+'</div><div class="pf"><div><div class="pt">'+esc(p.t)+'</div><div class="ps">'+esc(a.n)+' · '+(a.typ==='gra'?'gra':'apka')+'</div></div><button class="bm'+(on?' on':'')+'" data-bm="'+p.id+'" type="button" aria-label="Zapisz">'+BM+'</button></div></div>'}
+function est(p){return p.img?p.img[2]/p.img[1]:1.35}
+function lay(el,list){var n=ncols(),cols=[],hs=[];for(var i=0;i<n;i++){cols.push('');hs.push(0)}
+  list.forEach(function(p,k){var j=hs.indexOf(Math.min.apply(null,hs));cols[j]+=pinHTML(p,k);hs[j]+=est(p)+0.28});
+  el.innerHTML=list.length?cols.map(function(c){return '<div class="col">'+c+'</div>'}).join(''):'<div class="empty">'+(flt==='saved'?'Nic jeszcze nie zapisałeś. Stuknij zakładkę pod kafelkiem, a pojawi się tutaj.':'Nic nie znaleziono.')+'</div>'}
+function visible(){var s=norm(q.value.trim());return PINS.filter(function(p){var a=APPS[p.a];
+  if(flt==='saved'&&saved.indexOf(p.id)<0)return false;
+  if(flt==='gra'||flt==='apka'){if(a.typ!==flt)return false}else if(APPS[flt]&&p.a!==flt)return false;
+  return !s||norm(p.t+' '+p.d+' '+a.n).indexOf(s)>=0})}
+function render(){lay(grid,visible());var A=Object.keys(APPS);$('cnt').textContent=A.filter(function(k){return APPS[k].typ==='gra'}).length+' gry · '+A.filter(function(k){return APPS[k].typ==='apka'}).length+' apki'}
+function chips(){var h='<button class="chip txt" data-f="all">Wszystko</button><button class="chip" data-f="gra"><i>🎮</i>Gry</button><button class="chip" data-f="apka"><i>📱</i>Apki</button><button class="chip" data-f="saved"><i>🔖</i>Zapisane</button>';
+  Object.keys(APPS).forEach(function(k){h+='<button class="chip" data-f="'+k+'"><img src="'+APPS[k].ic+'" alt="">'+esc(APPS[k].n)+'</button>'});
+  $('chips').innerHTML=h;mark()}
+function mark(){[].forEach.call($('chips').children,function(b){b.classList.toggle('on',b.getAttribute('data-f')===flt)})}
+$('chips').onclick=function(e){var b=e.target.closest('.chip');if(!b)return;var f=b.getAttribute('data-f');flt=(flt===f&&f!=='all')?'all':f;mark();render();scrollTo({top:0,behavior:'smooth'})};
+q.oninput=function(){$('clr').hidden=!q.value;render()};
+$('clr').onclick=function(){q.value='';$('clr').hidden=true;render();q.focus()};
+function toggleSave(id){var i=saved.indexOf(id);if(i>=0)saved.splice(i,1);else saved.push(id);try{localStorage.setItem('apki-saved',JSON.stringify(saved))}catch(e){}
+  [].forEach.call(document.querySelectorAll('[data-bm="'+id+'"]'),function(b){b.classList.toggle('on',i<0)});
+  if(cur&&cur.id===id)dsv();toast(i<0?'Zapisano 🔖':'Usunięto z zapisanych');if(flt==='saved')render()}
+var tt;function toast(t){var el=$('toast');el.textContent=t;el.classList.add('on');clearTimeout(tt);tt=setTimeout(function(){el.classList.remove('on')},1600)}
+function share(title,text,u){if(navigator.share){navigator.share({title:title,text:text,url:u}).catch(function(){});return}
+  try{navigator.clipboard.writeText(u).then(function(){toast('Skopiowano link ✓')},function(){prompt('Skopiuj link:',u)})}catch(x){prompt('Skopiuj link:',u)}}
+function onGrid(e){var b=e.target.closest('.bm');if(b){e.stopPropagation();toggleSave(b.getAttribute('data-bm'));return}
+  var p=e.target.closest('.pin');if(p)open(p.getAttribute('data-id'))}
+grid.onclick=onGrid;$('grid2').onclick=onGrid;
+function link(p){return p.go||APPS[p.a].url}
+function dsv(){var on=saved.indexOf(cur.id)>=0,b=$('dsv');b.classList.toggle('on',on);b.querySelector('span').textContent=on?'Zapisano':'Zapisz'}
+function open(id,noHist){var p=PINS.filter(function(x){return x.id===id})[0];if(!p)return;cur=p;var a=APPS[p.a];
+  $('dic').innerHTML='<img src="'+a.ic+'" alt="">';$('dsrc').textContent=a.n;
+  $('dimg').innerHTML=p.img?'<img src="'+p.img[0]+'" width="'+p.img[1]+'" height="'+p.img[2]+'" alt="'+esc(p.t)+'">':p.poster;
+  $('dt').textContent=p.t;$('dd').textContent=p.d;$('dgo').href=link(p);$('dgo').firstChild.textContent=(a.go||'Odwiedź')+' ';
+  $('dsub').innerHTML=(a.sub||[]).map(function(s){return '<a href="'+s[1]+'">'+esc(s[0])+' ›</a>'}).join('');dsv();
+  var rest=PINS.filter(function(x){return x.id!==id}).sort(function(x,y){return (y.a===p.a)-(x.a===p.a)});lay($('grid2'),rest);
+  var dv=$('dv');dv.scrollTop=0;dv.classList.add('on');document.body.style.overflow='hidden';
+  if(!noHist)history.pushState({pin:id},'','#'+id)}
+function close(){$('dv').classList.remove('on');document.body.style.overflow='';cur=null}
+$('dx').onclick=function(){if(history.state&&history.state.pin)history.back();else close()};
+addEventListener('popstate',function(e){if(e.state&&e.state.pin)open(e.state.pin,true);else close()});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&cur)$('dx').click()});
+$('dsv').onclick=function(){toggleSave(cur.id)};
+$('dsh').onclick=$('dshare2').onclick=function(){share(cur.t,cur.d,abs(link(cur)))};
+$('shareAll').onclick=function(){share('Moje apki i gry','Zobacz moje apki i gry:',location.href.split('#')[0])};
+var rt,lastN=ncols();addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(ncols()!==lastN){lastN=ncols();render();if(cur)lay($('grid2'),PINS.filter(function(x){return x.id!==cur.id}))}},150)});
+chips();render();
+if(location.hash.length>1){var h=location.hash.slice(1);history.replaceState(null,'',location.pathname);open(h)}
 </script>
 </body>
 </html>
