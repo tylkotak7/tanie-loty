@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Moje apki i gry</title>
-<meta name="description" content="Zbiór moich apek i gier: disc golf, darts, tanie loty, Dziś w Wągrowcu, sygnały.">
+<meta name="description" content="Moje gry i apki: Disc Golf PL i Jedzonko Wągrowiec.">
 <meta name="theme-color" content="#121314">
 <meta property="og:title" content="Moje apki i gry">
-<meta property="og:description" content="Disc golf, darts, tanie loty, Dziś w Wągrowcu i więcej.">
+<meta property="og:description" content="Disc Golf PL i Jedzonko Wągrowiec.">
 <meta property="og:image" content="img/discgolf.jpg">
 <link rel="icon" href="img/ic-discgolf.png">
 <style>
@@ -67,7 +67,8 @@ button{font:inherit;color:inherit}
 .pos .ft{margin-top:12px;font-size:11px;font-weight:700;opacity:.75;text-transform:uppercase;letter-spacing:.06em}
 /* podgląd pinu jak na screenie */
 .dv{position:fixed;inset:0;z-index:50;background:var(--bg);overflow-y:auto;transform:translateY(100%);transition:transform .28s cubic-bezier(.2,.8,.2,1);overscroll-behavior:contain}
-.dv.on{transform:none}
+.dv{visibility:hidden;transition:transform .28s cubic-bezier(.2,.8,.2,1),visibility 0s .28s}
+.dv.on{transform:none;visibility:visible;transition:transform .28s cubic-bezier(.2,.8,.2,1)}
 .dbar{position:sticky;top:0;z-index:2;display:flex;align-items:center;gap:14px;padding:calc(12px + env(safe-area-inset-top,0px)) 16px 12px;background:var(--bg)}
 .dbar img,.dbar i{flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover;background:#fff;display:grid;place-items:center;font-style:normal;font-size:24px}
 .dbar b{flex:1;font-size:20px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -130,33 +131,26 @@ button{font:inherit;color:inherit}
 // Żeby dodać nową apkę: dopisz ją do APPS, a jej kafelki (zrzut ekranu lub plakat) do PINS.
 var APPS = {
   disc:{n:'Disc Golf', typ:'gra', ic:'img/ic-discgolf.png', url:'https://tylkotak7.github.io/discgolf/', go:'Graj'},
-  dart:{n:'Darts', typ:'gra', ic:'img/ic-darts.png', url:'https://tylkotak7.github.io/darts/', go:'Graj'},
-  wag: {n:'Dziś w Wągrowcu', typ:'apka', ic:'img/ic-wagrowiec.png', url:'../wagrowiec/'},
-  loty:{n:'Tanie loty', typ:'apka', ic:'img/ic-loty.png', url:'../'},
-  syg: {n:'Sygnały', typ:'apka', ic:'img/ic-sygnaly.png', url:'../sygnaly/', sub:[['Kokpit','../sygnaly/kokpit.html'],['HUD','../sygnaly/hud.html']]}
+  jedz:{n:'Jedzonko Wągrowiec', typ:'apka', ic:'img/ic-jedzonko.png', url:'https://tylkotak7.github.io/jedzonko-wagrowiec/',
+        sub:[['📲 Pobierz na Androida','https://github.com/tylkotak7/jedzonko-wagrowiec/releases/latest/download/JedzonkoWagrowiec.apk']]}
 };
 // img: [plik, szerokość, wysokość]  albo  poster: HTML plakatu
 var PINS = [
   {id:'dg1', a:'disc', nowe:1, img:['img/discgolf.jpg',480,689], t:'Disc Golf PL: rzuć dyskiem do kosza na prawdziwych polach',
    d:'Pola Złotów, Nowe Międzybłocie, Luboń i WRC Street w Wągrowcu. Kariera, puchary, własny bag dysków i ranking online ze znajomymi.'},
-  {id:'dt1', a:'dart', nowe:1, img:['img/darts.jpg',480,467], t:'Darts: licznik do 501, 301 i Szanghaju',
-   d:'Do 4 graczy, double out, sety i legi, gra online na kilku telefonach, głos i statystyki trafień na tarczy.'},
-  {id:'wg1', a:'wag', img:['img/wagrowiec.jpg',480,689], t:'Dziś w Wągrowcu: pogoda, śmieci i pociągi w jednym miejscu',
-   d:'Pogoda godzina po godzinie, karta „Na dziś”, odbiór śmieci, pociągi do Poznania, wiadomości z miasta. Działa jak apka na telefonie.'},
+  {id:'jz1', a:'jedz', nowe:1, img:['img/jedz1.jpg',480,689], t:'Jedzonko: co dziś zjeść w Wągrowcu?',
+   d:'37 knajp w jednym miejscu: co jest teraz otwarte, menu z cenami, ulubione i mapa. Kebab, pizza, burgery, obiady, sushi i kawiarnie.'},
+  {id:'jz2', a:'jedz', img:['img/jedz2.jpg',480,640], t:'Koło fortuny: gdzie dziś jemy?',
+   d:'Kręcisz kołem, a ono losuje knajpę spośród otwartych. Możesz pominąć miejsca, w których jadłeś w ostatnich dniach.'},
   {id:'dgp', a:'disc', poster:'<div class="pos dark"><h3>8 pól disc golfa</h3><small>Wielkopolska w jednej grze</small><ul><li><b style="--c:#a3e635">1</b>Złotów 12 · las</li><li><b style="--c:#a3e635">2</b>Złotów 22 · mando</li><li><b style="--c:#a3e635">3</b>Nowe Międzybłocie</li><li><b style="--c:#a3e635">4</b>Luboń · Lasek Majoński</li><li><b style="--c:#a3e635">5</b>Nowy Luboń</li><li><b style="--c:#a3e635">6</b>WRC Street · Wągrowiec</li><li><b style="--c:#a3e635">7</b>Świetlista noc</li><li><b style="--c:#a3e635">8</b>Twoje własne mapki</li></ul><div class="ft">🥏 Disc Golf PL</div></div>',
    t:'8 pól disc golfa z Wielkopolski w jednej grze', d:'Od leśnego Złotowa po nocne pole ze świecącymi dyskami. Możesz też zbudować własną mapkę.'},
-  {id:'lt1', a:'loty', img:['img/loty.jpg',480,738], t:'Tanie loty z Poznania i innych lotnisk w Polsce',
-   d:'Okazja tygodnia, loty do Tajlandii, filtry ceny i długości wyjazdu. Poznań, Wrocław, Warszawa, Gdańsk i więcej.'},
-  {id:'wgp', a:'wag', poster:'<div class="pos"><h3>6 rzeczy, które apka zrobi za Ciebie</h3><small>Dziś w Wągrowcu</small><ul><li><b>🗑️</b>Przypomni o śmieciach</li><li><b style="--c:#bfe3ff">🚆</b>Pokaże najbliższy pociąg</li><li><b style="--c:#ffd0c2">🏷️</b>Znajdzie najtańsze masło</li><li><b style="--c:#d7f5c4">⛽</b>Sprawdzi ceny paliw</li><li><b style="--c:#e8d4ff">🎬</b>Powie, co grają w kinie</li><li><b style="--c:#ffe9a8">🎲</b>Wylosuje obiad i weekend</li></ul><div class="ft">📍 Wągrowiec</div></div>',
-   t:'6 rzeczy, które Dziś w Wągrowcu zrobi za Ciebie', d:'Śmieci, pociągi, promocje ze wszystkich gazetek, paliwa, kino i pomysły na obiad. Wszystko odświeża się samo.'},
-  {id:'sg2', a:'syg', img:['img/kokpit.jpg',480,689], t:'Kokpit sygnałów: radar instrumentów i strategii', d:'Neonowy widok sygnałów dla BTC, złota, ropy i ETH. Obracasz sieć palcem.', go:'../sygnaly/kokpit.html'},
+  {id:'jzp', a:'jedz', poster:'<div class="pos"><h3>Wągrowiec na talerzu</h3><small>37 miejsc w Jedzonku</small><ul><li><b>🥙</b>Kebab · 8 miejsc</li><li><b style="--c:#ffd0c2">🍕</b>Pizza · 7</li><li><b style="--c:#d7f5c4">🍲</b>Obiady · 6</li><li><b style="--c:#ffe9a8">🍔</b>Burgery · 5</li><li><b style="--c:#e8d4ff">🍷</b>Restauracje · 5</li><li><b style="--c:#bfe3ff">☕</b>Kawiarnie · 3</li><li><b style="--c:#ffd6e7">🥢</b>Azja i sushi · 2</li></ul><div class="ft">🍽️ Jedzonko Wągrowiec</div></div>',
+   t:'Wągrowiec na talerzu: 37 knajp w jednej apce', d:'Kebab, pizza, obiady, burgery, restauracje, kawiarnie i sushi. Filtr „otwarte teraz” i menu z cenami.'},
   {id:'dg2', a:'disc', img:['img/discgolf2.jpg',480,516], t:'Twój bag dysków i jak lata dysk', d:'Wybierz firmę dysków, sprawdź lot putterem, midrangem i driverem: hyzer, anhyzer, flex.'},
-  {id:'wg2', a:'wag', img:['img/wagrowiec-miasto.jpg',480,664], t:'Promocje ze wszystkich gazetek: Kaufland, Lidl, Biedronka, Netto, Dino',
-   d:'Wyszukiwarka ok. 3000 produktów z gazetek, najtańsze ceny dla Twojej listy zakupów i średnie ceny paliw.'},
-  {id:'sg1', a:'syg', img:['img/sygnaly.jpg',480,406], t:'Sygnały wejścia na 15m, 1h i 4h', d:'Kilka strategii do wyboru: momentum, trend EMA+RSI, wybicia, kombo i odbicia od Bollingera.'},
-  {id:'hp', a:'wag', poster:'<div class="pos blue"><h3>Apka na ekranie telefonu w 3 krokach</h3><small>Działa dla każdej apki z tej strony</small><ul><li><b style="--c:rgba(255,255,255,.25)">1</b>Otwórz apkę w Chrome lub Safari</li><li><b style="--c:rgba(255,255,255,.25)">2</b>Menu ⋮ albo Udostępnij ⬆️</li><li><b style="--c:rgba(255,255,255,.25)">3</b>„Dodaj do ekranu głównego”</li></ul><div class="ft">📲 Gotowe, ikona jak w sklepie</div></div>',
-   t:'Jak dodać apkę na ekran telefonu', d:'Na Androidzie: menu ⋮ w Chrome i „Dodaj do ekranu głównego”. Na iPhonie: przycisk Udostępnij w Safari i „Do ekranu początkowego”.'},
-  {id:'sg3', a:'syg', img:['img/hud.jpg',480,369], t:'HUD: tylko kiedy wejść, SL i TP', d:'Najprostszy widok sygnałów: kierunek, stop loss i take profit, bez zbędnych wykresów.', go:'../sygnaly/hud.html'}
+  {id:'jz3', a:'jedz', img:['img/jedz3.jpg',480,738], t:'Catering na święta z wągrowieckich restauracji',
+   d:'Gotowe dania wigilijne i świąteczne z cenami, terminem zamówień i przyciskiem „Zadzwoń i zamów”.'},
+  {id:'hp', a:'jedz', poster:'<div class="pos blue"><h3>Apka na ekranie telefonu w 3 krokach</h3><small>Działa dla każdej apki z tej strony</small><ul><li><b style="--c:rgba(255,255,255,.25)">1</b>Otwórz apkę w Chrome lub Safari</li><li><b style="--c:rgba(255,255,255,.25)">2</b>Menu ⋮ albo Udostępnij ⬆️</li><li><b style="--c:rgba(255,255,255,.25)">3</b>„Dodaj do ekranu głównego”</li></ul><div class="ft">📲 Gotowe, ikona jak w sklepie</div></div>',
+   t:'Jak dodać apkę na ekran telefonu', d:'Na Androidzie: menu ⋮ w Chrome i „Dodaj do ekranu głównego”. Na iPhonie: przycisk Udostępnij w Safari i „Do ekranu początkowego”. Jedzonko możesz też pobrać jako plik APK.'}
 ];
 
 // ====== LOGIKA ======
@@ -179,7 +173,7 @@ function visible(){var s=norm(q.value.trim());return PINS.filter(function(p){var
   if(flt==='saved'&&saved.indexOf(p.id)<0)return false;
   if(flt==='gra'||flt==='apka'){if(a.typ!==flt)return false}else if(APPS[flt]&&p.a!==flt)return false;
   return !s||norm(p.t+' '+p.d+' '+a.n).indexOf(s)>=0})}
-function render(){lay(grid,visible());var A=Object.keys(APPS);$('cnt').textContent=A.filter(function(k){return APPS[k].typ==='gra'}).length+' gry · '+A.filter(function(k){return APPS[k].typ==='apka'}).length+' apki'}
+function render(){lay(grid,visible());var A=Object.keys(APPS);var g=A.filter(function(k){return APPS[k].typ==='gra'}).length,ap=A.length-g;function pl(n,a,b,c){return n+' '+(n===1?a:(n%10>=2&&n%10<=4&&(n%100<12||n%100>14))?b:c)}$('cnt').textContent=pl(g,'gra','gry','gier')+' · '+pl(ap,'apka','apki','apek')}
 function chips(){var h='<button class="chip txt" data-f="all">Wszystko</button><button class="chip" data-f="gra"><i>🎮</i>Gry</button><button class="chip" data-f="apka"><i>📱</i>Apki</button><button class="chip" data-f="saved"><i>🔖</i>Zapisane</button>';
   Object.keys(APPS).forEach(function(k){h+='<button class="chip" data-f="'+k+'"><img src="'+APPS[k].ic+'" alt="">'+esc(APPS[k].n)+'</button>'});
   $('chips').innerHTML=h;mark()}
