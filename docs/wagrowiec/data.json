@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:37:39.621Z",
+ "updated": "2026-12-02T14:42:13.496Z",
  "news": [
   {
    "t": "Pogoda na dziś (02.12) dla Wągrowca. Odkryj, co może Cię czekać",
@@ -181,12 +181,6 @@
   ]
  },
  "cinema": [
-  {
-   "t": "Struś Pędziwiatr i zemsta Kojota / Dubbing",
-   "d": "2026-12-02",
-   "h": "16:00",
-   "u": "https://www.bilety24.pl/kino/623-strus-pedziwiatr-i-zemsta-kojota-dubbing-169268?id=1027687"
-  },
   {
    "t": "Najlepsza owsianka na świecie",
    "d": "2026-12-02",
@@ -998,7 +992,7 @@
    "name": "Gazetka Tygodnia",
    "from": "2026-12-03",
    "to": "2026-12-09",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/539958/"
+   "url": "https://blix.pl/sklep/kaufland/gazetka/540555/"
   },
   {
    "shop": "Kaufland",
@@ -1026,7 +1020,7 @@
    "name": "Oferta od czwartku",
    "from": "2026-12-03",
    "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540441/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/540696/"
   },
   {
    "shop": "Lidl",
@@ -1047,7 +1041,7 @@
    "name": "Oferta od poniedziałku",
    "from": "2026-11-30",
    "to": "2026-12-02",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540426/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/540690/"
   },
   {
    "shop": "Biedronka",
@@ -1114,6 +1108,13 @@
   },
   {
    "shop": "Dino",
+   "name": "Mikołajki",
+   "from": "2026-12-02",
+   "to": "2026-12-06",
+   "url": "https://blix.pl/sklep/dino/gazetka/540522/"
+  },
+  {
+   "shop": "Dino",
    "name": "Specjalna oferta na 02.12.2026 - promocje spoza gazetki",
    "from": "2026-12-02",
    "to": "2026-12-02",
@@ -1125,13 +1126,6 @@
    "from": "2026-12-02",
    "to": "2026-12-08",
    "url": "https://blix.pl/sklep/dino/gazetka/540414/"
-  },
-  {
-   "shop": "Dino",
-   "name": "Rozgrzewające zupy na zimę - sprawdź przepisy",
-   "from": "2026-12-02",
-   "to": "2026-12-08",
-   "url": "https://blix.pl/sklep/dino/gazetka/540417/"
   }
  ]
 }
