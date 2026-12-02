@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T05:33:59.944Z",
+ "updated": "2026-12-02T08:56:15.700Z",
  "news": [
   {
    "t": "Pogoda na dziś (02.12) dla Wągrowca. Odkryj, co może Cię czekać",
@@ -12,12 +12,6 @@
    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1dFUnhyOHduOFk3OUViVmo5dTRpOXlFYlprTnRUalQzbUN1RVZ1ekVfTW42eUdkNlRKaGk4NGtEazlqeFZFRDhXVFI2SEpWSExtMDBkbHd3N244bFA5a0JEQ0xiMi0zOVoyMHJzUUh1blhOOEdmSEM3LWluN1dRckNSSndTSm8?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-02"
-  },
-  {
-   "t": "Kup zabawki i zyskaj nawet 120 zł na kolejne zakupy. Mikołajkowa promocja w Carrefour!",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWJBNXNRNjR4RzcxTXBnWmlFcjZtWnZ0SXRCM2JLRU40Tjg5aS05OWRUMnZYeXRNVDBWZEprRks4bU52ak1ramM1a0JsX0Exb3VEMFlUVU44VXNPekIyekVRSWo2R1U1SDRxYm5TUkhRZXIybmRpZXZXck5GWmNFSEdyUnRkaGVWRmVWZUhaSXcwcTVGc1hrdE9MZGtrS3NWTHcxT25ZRF9leFlYUzN0SlVJRXNjaUcyOHpfUktSN1piY2tOVEgzR1FORDM5QnM?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-01"
   },
   {
    "t": "Miejskie stypendia i nagrody dla uczniów Szkół Podstawowych nr 2, 3 i 4",
@@ -38,14 +32,20 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Grzaniec, iluminacje i magia świąt. Oto największe jarmarki w Wielkopolsce",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMERyLVZ5M285LTU1cV9uNWZuUzdYcDZjME9WMkNoV1pGMjhsd18wZ3g2dEN3Q0w3TWFheW90Vm5iaExnZndUdGF0TGtNRERKZ1JmLWtYV0VnT1pTQnhEYTNJdHZkQ0NQSEpTNFVtdWR1Nm5WT000QVAzUUhBeHEyUlpMQzJMbHJBT2R2azVvNGk0a21Pc1BrbFVaMzNOaVdERm4wRzc4alk4WDAyRWd6MW5XcFdFeXBnX0Fxa056ZGNSZ2ZjOVpCNzBaQ0M1T1U?oc=5",
+   "t": "Jakie liczby pojawiły się w najnowszych losowaniach? Zobacz wyniki z 1.12.2026",
+   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONm5DTWZQOVpBcl9reW5jZEZGdWNHS3pZb1FhTjd6aUMyeEZJeTgtd1MyM2hZQmgwd2RRcGxoTmhCbDk5Vm1LMklkNTczclZKOUZCaFZQVzBCSE9WQVhmd0pHM3FKOXBxVUs5MFdJZVlDX0ctNGppUk9fMmo0NU0xU0lsN0sxTTJjNDdBeG0zbGxQa2NuZldrZFduemJFVHBpcnhxZFI4N2lOXzlvMlgzTFYwVGQ5LVZ0QjFTQURhemJLYldEejV2SllVdEVNcjRodVVBWA?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   },
   {
-   "t": "Jakie liczby pojawiły się w najnowszych losowaniach? Zobacz wyniki z 1.12.2026",
-   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONm5DTWZQOVpBcl9reW5jZEZGdWNHS3pZb1FhTjd6aUMyeEZJeTgtd1MyM2hZQmgwd2RRcGxoTmhCbDk5Vm1LMklkNTczclZKOUZCaFZQVzBCSE9WQVhmd0pHM3FKOXBxVUs5MFdJZVlDX0ctNGppUk9fMmo0NU0xU0lsN0sxTTJjNDdBeG0zbGxQa2NuZldrZFduemJFVHBpcnhxZFI4N2lOXzlvMlgzTFYwVGQ5LVZ0QjFTQURhemJLYldEejV2SllVdEVNcjRodVVBWA?oc=5",
+   "t": "Zmarł policjant z regionu. Walczył z ciężką chorobą. W przeszłości uratował dziecku życie",
+   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWdoV2ZEeHpGRVdKT3Bab3Y4RjFJSFdBZkZ1V05ZVVhmVEpwUFpCZ3NYbHNNZlBUQWVWRUtNbEw4WEtmN0ZCblgzVGY3WmRKbE5mTHA2TlREOThlcUtGeXdVd2xUczhPSTc3MFRMTTE5TjJCY0k4Z1ZkWlJmVHZuWFZGd2t4VExlVkpVSzMxaXdFV1lXUGlyNFZ4aWQtNXhIbG5jaDFRSkhITFg1RUdtNUVvV25lYXpXM0M1MHdkNVQ?oc=5",
+   "s": "ePoznan",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Jakie były rezultaty losowań lotto 1.12.2026? Dowiedz się, czy wygrałeś",
+   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnhZZ084dUt0YlJ3cktNY0VmTXFGdWFTZXh2Sk96aldmdmlTeTNLT1ZBbkR6YjBlTkJzMEVIN2h6d3VSN3lJdm5Qek0tWnJVSzh1NmJIVHN5aDNhNEsyQUJmRDM1RWptRjd1c2FNenVyNmtFNTZHaGd6RnZQVEM3OWxiX2RmOV9WU3V5SURoa0NYVk5tUm9GQVRDMG9zY3lNb3R3RjBnb2kxcDdqbDdLRTJyazJCNVdXNG0zcHZxNElSRHFaMW90TW1kWGNKVkZWZVZRTlNJX2ZSUQ?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   }
@@ -1111,6 +1111,13 @@
    "from": "2026-11-23",
    "to": "2026-12-06",
    "url": "https://blix.pl/sklep/dino/gazetka/537672/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Zakupowe inspiracje w Dino",
+   "from": "2026-12-02",
+   "to": "2026-12-04",
+   "url": "https://blix.pl/sklep/dino/gazetka/540342/"
   },
   {
    "shop": "Dino",
