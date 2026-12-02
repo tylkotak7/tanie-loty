@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-02T08:56:15.700Z",
+ "updated": "2026-12-02T11:37:39.621Z",
  "news": [
   {
    "t": "Pogoda na dziś (02.12) dla Wągrowca. Odkryj, co może Cię czekać",
    "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONGpjaGZLdEE0QlZIUWU3cUlTYXRyRVZzSXN3eGFmdF9uOW1IRUxrU1FNWlpGVGZVQzBKVkVFR29EZXJaVUJxcDBZeThpMWRIVXJlMzBVWmZFc1k4TjFDWERGOGRCR09yS3dWeVpxR3ZLMVh2eUZjRXNxYk1vclV6YWdyZ3lhNE8ySFFTQ1B2YmpEcl9qM0JvZHVOZ09WVkROZEdaampNYnAwWFo2cDNwMjNxdmpGa05STGZ1VEJDOG1va29XSkFIb0tWa0xrVlNYMlFVLU9YaU84bGc?oc=5",
    "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-02"
+  },
+  {
+   "t": "IMGW - Ostrzeżenie meteorologiczne - Opady marznące /1",
+   "l": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZXZMb0N6NzZaYU5PQ2sxVlhPb1F0czBMbm9wcE82VjFRZzl0WklMdEY1VkNnUmhkc2plZFVaYmppRmxEUzZhTm1nbXYzNWJVUDdnWFU4amJzN3EyQnhGNU9Bd3J5c3ZOM21JT0F4T0ZaZ21XMVItTXhDZGx3NWhIdHp5cUFWMWJKRmNscEVKbVpTLTVtY2xHYTFoM1lZVlF2cW5xeEJmWFpGSk0?oc=5",
+   "s": "Urząd Gminy Wągrowiec",
    "d": "2026-12-02"
   },
   {
@@ -14,38 +20,32 @@
    "d": "2026-12-02"
   },
   {
+   "t": "Sprawdź, czy spadnie dzisiaj (01.12) śnieg w Wągrowcu. Prognoza pogody na najbliższe dni",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDJVSE4wcTlfOTd6Y2RNbFUyVmRYbDg4SVh3R2haWV9XUUw3eWsxM1VINUE0SXZTR1RSMTgyNFdFV0ZER3pqZzFiTDBOTW5LVTd2M2pJYUt4WENBV0EzWUlSeDcwTnpoa05PdmFHWE9DLTR0azI1V1ROYUM1VVdLTnVnazZMU2xPdUdBZjFNVTF6R3ZhSnRTRngyODRXMTdCdlFGajkxQnZCZWpGWE9PSEh6bmhZdmJLQ2p3Y2x3N2RCYk5XTkY3NnhWLVpIV00?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Zmarł asp. sztab. Damian Dworek",
+   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZlhZT2puVXNoWHFtbG9Xal9XSXBRUjhoQzRtZnJhOTM1UTk0dXF0RGRvRlh6SDQ1QTd4enJpX0FidmJMSkZzX0xTZUd0ekVET1p4bTZFakNKX3BKSlE3U0NUSFlPUU50U3Z1SGZyUEVIVGVjODNrQnBTWVNGUkF2cDl0NlAtQmZHbHlSQXR3VEpIS0dYZXc?oc=5",
+   "s": "Fakty Pilskie",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Kup zabawki i zyskaj nawet 120 zł na kolejne zakupy. Mikołajkowa promocja w Carrefour!",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWJBNXNRNjR4RzcxTXBnWmlFcjZtWnZ0SXRCM2JLRU40Tjg5aS05OWRUMnZYeXRNVDBWZEprRks4bU52ak1ramM1a0JsX0Exb3VEMFlUVU44VXNPekIyekVRSWo2R1U1SDRxYm5TUkhRZXIybmRpZXZXck5GWmNFSEdyUnRkaGVWRmVWZUhaSXcwcTVGc1hrdE9MZGtrS3NWTHcxT25ZRF9leFlYUzN0SlVJRXNjaUcyOHpfUktSN1piY2tOVEgzR1FORDM5QnM?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-01"
+  },
+  {
    "t": "Miejskie stypendia i nagrody dla uczniów Szkół Podstawowych nr 2, 3 i 4",
    "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVm9LajBIN1NDRVRzRVRLNjFzbHF0cWUyRGtKb3J6czdNOC1GcVpaTDFLeHNRZU9NUHJDdi1qOG5TNUJudFdZRGNDV0VLZlZMa2k3VUFrbElTQlNEOEtVUGhwMUlVVWpJQzhRS2d4OXVFM0V6VHVSMTROVkdLNWgwZXF4djIyZlVzSzJ6TWtkakVCOGtrX2J6MVhlRzJjRWpPOHBla2hDeFFHRjZKdFE0M01NLXYxeWhjeFRkMw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   },
   {
-   "t": "Czy pogoda dziś (01.12) zaskoczy mieszkańców Wągrowca? Dowiedz się więcej",
-   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeG01a0dUNmdJdXREbjVxUnZWUlZERlgtY1NSRHZpN1k4bWRTNDFrNzltTEFoWjY5VnkxWmVBVGNyZTlud2RNdHg2UmcxZHd5Zm5aZkxGZFNJX0oxdkcyaUtSSjNGbHVhOTNRLUdLRHpGWk1NdHFnel9MdWZuM1VKU1RYVTh0ejVsSlpRTHE1blRqNnR4eXlmRTJ6VjRQSElEbWpZakZyR1JzTFZxMkY4amVNN1hSbWNNMTlaZW41R0s2QWpwTUE?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Jakie wyniki odnotowano w lotto 1.12.2026? Sprawdź swoje typy",
-   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVQycU9kcUZ5TkxPRlFYZV8wQV9WSGVVT0RmWWx0UzJHSzJGeGFEMXozbGxaRUEwQ2lHbG9yRVkzdjBfZjR0TUI5UjZ2dXlUbWNQUmdaa08wNE9BaHM2ZHdQVm1qaTA4REg2bHNQQUppTzVfNFBHdy0xMnItTGRZTWtDNDNab1NSalFCQTVmYXQwN3ZpTkNFRlFsTU1YYUR2UHJSOVRFdXVHa2gxVURJSE9hSUNaczNHVDd0cWV4bDY4Ri10Q0Mw?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Jakie liczby pojawiły się w najnowszych losowaniach? Zobacz wyniki z 1.12.2026",
-   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONm5DTWZQOVpBcl9reW5jZEZGdWNHS3pZb1FhTjd6aUMyeEZJeTgtd1MyM2hZQmgwd2RRcGxoTmhCbDk5Vm1LMklkNTczclZKOUZCaFZQVzBCSE9WQVhmd0pHM3FKOXBxVUs5MFdJZVlDX0ctNGppUk9fMmo0NU0xU0lsN0sxTTJjNDdBeG0zbGxQa2NuZldrZFduemJFVHBpcnhxZFI4N2lOXzlvMlgzTFYwVGQ5LVZ0QjFTQURhemJLYldEejV2SllVdEVNcjRodVVBWA?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Zmarł policjant z regionu. Walczył z ciężką chorobą. W przeszłości uratował dziecku życie",
-   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWdoV2ZEeHpGRVdKT3Bab3Y4RjFJSFdBZkZ1V05ZVVhmVEpwUFpCZ3NYbHNNZlBUQWVWRUtNbEw4WEtmN0ZCblgzVGY3WmRKbE5mTHA2TlREOThlcUtGeXdVd2xUczhPSTc3MFRMTTE5TjJCY0k4Z1ZkWlJmVHZuWFZGd2t4VExlVkpVSzMxaXdFV1lXUGlyNFZ4aWQtNXhIbG5jaDFRSkhITFg1RUdtNUVvV25lYXpXM0M1MHdkNVQ?oc=5",
-   "s": "ePoznan",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Jakie były rezultaty losowań lotto 1.12.2026? Dowiedz się, czy wygrałeś",
-   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYnhZZ084dUt0YlJ3cktNY0VmTXFGdWFTZXh2Sk96aldmdmlTeTNLT1ZBbkR6YjBlTkJzMEVIN2h6d3VSN3lJdm5Qek0tWnJVSzh1NmJIVHN5aDNhNEsyQUJmRDM1RWptRjd1c2FNenVyNmtFNTZHaGd6RnZQVEM3OWxiX2RmOV9WU3V5SURoa0NYVk5tUm9GQVRDMG9zY3lNb3R3RjBnb2kxcDdqbDdLRTJyazJCNVdXNG0zcHZxNElSRHFaMW90TW1kWGNKVkZWZVZRTlNJX2ZSUQ?oc=5",
+   "t": "Gmina Skoki została wyróżniona za organizowanie działań proekologicznych",
+   "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak1PNDdScjB5amlHaEpiOUMxXy1xOVktbzh4UmZ5QWlaLUcyTzdXMDNPaGFuejlFSVdLMXIxNjZSTklOMjR5eDZqbTc2dkhxWk0wT2RNRld5LVdfRlo3QlY0Qm00WGhyVkpKU3pBZl9fR2dBd3pVZXZoUzgtVkZiblk1LWNaLW82RktQX1FoVjV5QW1wd3F1c1dyUjNlb2JMOUs5NE55ZnVsMTRuQ25vZk1JUmVVREtXc0dVbXQydw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   }
@@ -1026,7 +1026,7 @@
    "name": "Oferta od czwartku",
    "from": "2026-12-03",
    "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540261/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/540441/"
   },
   {
    "shop": "Lidl",
@@ -1047,7 +1047,7 @@
    "name": "Oferta od poniedziałku",
    "from": "2026-11-30",
    "to": "2026-12-02",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540210/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/540426/"
   },
   {
    "shop": "Biedronka",
@@ -1114,24 +1114,24 @@
   },
   {
    "shop": "Dino",
-   "name": "Zakupowe inspiracje w Dino",
+   "name": "Specjalna oferta na 02.12.2026 - promocje spoza gazetki",
    "from": "2026-12-02",
-   "to": "2026-12-04",
-   "url": "https://blix.pl/sklep/dino/gazetka/540342/"
+   "to": "2026-12-02",
+   "url": "https://blix.pl/sklep/dino/gazetka/540408/"
   },
   {
    "shop": "Dino",
-   "name": "Gazetka 49 / 2026",
+   "name": "Nowości w Dino!",
    "from": "2026-12-02",
    "to": "2026-12-08",
-   "url": "https://blix.pl/sklep/dino/gazetka/540231/"
+   "url": "https://blix.pl/sklep/dino/gazetka/540414/"
   },
   {
    "shop": "Dino",
-   "name": "Owoce i warzywa - przegląd cen i ciekawostki",
-   "from": "2026-11-30",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/dino/gazetka/539337/"
+   "name": "Rozgrzewające zupy na zimę - sprawdź przepisy",
+   "from": "2026-12-02",
+   "to": "2026-12-08",
+   "url": "https://blix.pl/sklep/dino/gazetka/540417/"
   }
  ]
 }
