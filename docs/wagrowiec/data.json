@@ -1,11 +1,23 @@
 {
- "updated": "2026-12-02T02:43:08.415Z",
+ "updated": "2026-12-02T05:33:59.944Z",
  "news": [
+  {
+   "t": "Pogoda na dziś (02.12) dla Wągrowca. Odkryj, co może Cię czekać",
+   "l": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxONGpjaGZLdEE0QlZIUWU3cUlTYXRyRVZzSXN3eGFmdF9uOW1IRUxrU1FNWlpGVGZVQzBKVkVFR29EZXJaVUJxcDBZeThpMWRIVXJlMzBVWmZFc1k4TjFDWERGOGRCR09yS3dWeVpxR3ZLMVh2eUZjRXNxYk1vclV6YWdyZ3lhNE8ySFFTQ1B2YmpEcl9qM0JvZHVOZ09WVkROZEdaampNYnAwWFo2cDNwMjNxdmpGa05STGZ1VEJDOG1va29XSkFIb0tWa0xrVlNYMlFVLU9YaU84bGc?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-02"
+  },
   {
    "t": "Struś Pędziwiatr i zemsta Kojota w Wągrowcu",
    "l": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1dFUnhyOHduOFk3OUViVmo5dTRpOXlFYlprTnRUalQzbUN1RVZ1ekVfTW42eUdkNlRKaGk4NGtEazlqeFZFRDhXVFI2SEpWSExtMDBkbHd3N244bFA5a0JEQ0xiMi0zOVoyMHJzUUh1blhOOEdmSEM3LWluN1dRckNSSndTSm8?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-02"
+  },
+  {
+   "t": "Kup zabawki i zyskaj nawet 120 zł na kolejne zakupy. Mikołajkowa promocja w Carrefour!",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRWJBNXNRNjR4RzcxTXBnWmlFcjZtWnZ0SXRCM2JLRU40Tjg5aS05OWRUMnZYeXRNVDBWZEprRks4bU52ak1ramM1a0JsX0Exb3VEMFlUVU44VXNPekIyekVRSWo2R1U1SDRxYm5TUkhRZXIybmRpZXZXck5GWmNFSEdyUnRkaGVWRmVWZUhaSXcwcTVGc1hrdE9MZGtrS3NWTHcxT25ZRF9leFlYUzN0SlVJRXNjaUcyOHpfUktSN1piY2tOVEgzR1FORDM5QnM?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-01"
   },
   {
    "t": "Miejskie stypendia i nagrody dla uczniów Szkół Podstawowych nr 2, 3 i 4",
@@ -20,26 +32,14 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Grzaniec, iluminacje i magia świąt. Oto największe jarmarki w Wielkopolsce",
-   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMERyLVZ5M285LTU1cV9uNWZuUzdYcDZjME9WMkNoV1pGMjhsd18wZ3g2dEN3Q0w3TWFheW90Vm5iaExnZndUdGF0TGtNRERKZ1JmLWtYV0VnT1pTQnhEYTNJdHZkQ0NQSEpTNFVtdWR1Nm5WT000QVAzUUhBeHEyUlpMQzJMbHJBT2R2azVvNGk0a21Pc1BrbFVaMzNOaVdERm4wRzc4alk4WDAyRWd6MW5XcFdFeXBnX0Fxa056ZGNSZ2ZjOVpCNzBaQ0M1T1U?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Jakie wyniki odnotowano w lotto 1.12.2026? Sprawdź swoje typy",
    "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMVQycU9kcUZ5TkxPRlFYZV8wQV9WSGVVT0RmWWx0UzJHSzJGeGFEMXozbGxaRUEwQ2lHbG9yRVkzdjBfZjR0TUI5UjZ2dXlUbWNQUmdaa08wNE9BaHM2ZHdQVm1qaTA4REg2bHNQQUppTzVfNFBHdy0xMnItTGRZTWtDNDNab1NSalFCQTVmYXQwN3ZpTkNFRlFsTU1YYUR2UHJSOVRFdXVHa2gxVURJSE9hSUNaczNHVDd0cWV4bDY4Ri10Q0Mw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   },
   {
-   "t": "Zmarł policjant z regionu. Walczył z ciężką chorobą. W przeszłości uratował dziecku życie",
-   "l": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdWdoV2ZEeHpGRVdKT3Bab3Y4RjFJSFdBZkZ1V05ZVVhmVEpwUFpCZ3NYbHNNZlBUQWVWRUtNbEw4WEtmN0ZCblgzVGY3WmRKbE5mTHA2TlREOThlcUtGeXdVd2xUczhPSTc3MFRMTTE5TjJCY0k4Z1ZkWlJmVHZuWFZGd2t4VExlVkpVSzMxaXdFV1lXUGlyNFZ4aWQtNXhIbG5jaDFRSkhITFg1RUdtNUVvV25lYXpXM0M1MHdkNVQ?oc=5",
-   "s": "ePoznan",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Jakie numery zostały dziś wylosowane? Sprawdź wyniki lotto z 1.12.2026",
-   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQckJtR1VaUEI5UEc4VHZHNFlhS1Q0SEprOG12d25pTlA0Qm5NTHVsajRZVUJrdkVuUGU4Nnd4Mzc3UkFGYndaZDM3UTVVcm5LNEdQeVExeUczZkZ0WkxPX3lJc1B5ZjJlRUlLY1YxUGdmN0VnSDhpQ2hLNDN2RUFIc1liVlI1VDVNWDU4QTRoekdwVUd3VmV3SmhOd2E2eUJ0Y3J2NTZCOFl3Z3ZJTUpma091M3pjeVlTaWpXcUlMalFTcExGR3Nn?oc=5",
+   "t": "Grzaniec, iluminacje i magia świąt. Oto największe jarmarki w Wielkopolsce",
+   "l": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMERyLVZ5M285LTU1cV9uNWZuUzdYcDZjME9WMkNoV1pGMjhsd18wZ3g2dEN3Q0w3TWFheW90Vm5iaExnZndUdGF0TGtNRERKZ1JmLWtYV0VnT1pTQnhEYTNJdHZkQ0NQSEpTNFVtdWR1Nm5WT000QVAzUUhBeHEyUlpMQzJMbHJBT2R2azVvNGk0a21Pc1BrbFVaMzNOaVdERm4wRzc4alk4WDAyRWd6MW5XcFdFeXBnX0Fxa056ZGNSZ2ZjOVpCNzBaQ0M1T1U?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-01"
   },
