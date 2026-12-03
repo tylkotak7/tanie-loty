@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:46:18.820Z",
+ "updated": "2026-12-03T17:25:34.077Z",
  "news": [
   {
    "t": "Czy Święty Mikołaj istnieje? Pewna dzielna poszukiwaczka przygód postanawia to udowodnić w nowej, pełnej humoru animacji dla całej rodziny!",
@@ -32,6 +32,12 @@
    "d": "2026-12-03"
   },
   {
+   "t": "Bankowość Prime w Credit Agricole. Oferta dla wymagających klientów",
+   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPLWdFSDI2N0xXQ1FXa2Z3YVM2ZzlTQkxTdW1qRS1WX0w1dVNyZjhmZUl4M2R6OHV3TGl4am9CZ2FTZ3ZMR0FtSVEwSFlqUXdaUlN1RHlEdTdwN1pFU3FmdmRlNlNXdklLdlRfcWZMZVotRWNXckExbHRMdXRhQUV4UDlBRXVpeWw3ZzBrUzJBejNGNUhxZ1ZDS0VVLXhLR0VxM3dyWmNhYjRYc3NSUmZZaWV6VkJGWVk?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-03"
+  },
+  {
    "t": "Jakie warunki zapowiadają się dziś (03.12) w Wągrowcu? Sprawdź szczegóły",
    "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeVM2REJjaUlOekJQWl9MdmIyb2lOZklQcFBBWTgwbWdhRmc0V3ZZa1c0RldyUmNkekNMdjhzbWhFbzF1TlZBVFQ2d3VLVjE5VkNOeXdlbFA2d1pSWElZeUNqcmVvOFlmVHRBZWhkTU8tX0I3NEtvdzhWT0hCN1BGREhrTGNfQ0pCN3NhWUVFSlhON21YQnNsLThPWHB0bUpRV1FnTkhRclNvUkpIcl96VjhxM0l6UWR3RzM2bjExWjVLOWJxZGdudA?oc=5",
    "s": "Wągrowiec Nasze Miasto",
@@ -40,12 +46,6 @@
   {
    "t": "Jak zakończyły się gry lotto 3.12.2026? Sprawdź wyniki swoich typów",
    "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYTZCM0dEZldPV1dMV0FqT1FLUWQxbGJlZjhZdEZEZ0o1cVVOdk5WR3QxZm1uUG9zLXAwQm1CUy02RTJRV1hIN0xaRlpWQ0lYRi16aGJWVnR6eEMyOUNvb1g3U0N6VG9HalNJeTFFay1UZHJXTjVnV05hekQ0b1Q3UHl5T0hHTkNJdjFLaER1WV9keXNxOExHRFM0cE1LVFZBNUFWd2dhc0dDcGNLQWIyQXdRelhxWWtRQl9KX3VLTm1HaGJJbEg1UA?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-03"
-  },
-  {
-   "t": "Co było najważniejsze wczoraj? Przegląd mediów dla Wągrowca (3.12).",
-   "l": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSDNGMVJoZm9HUmpXeHdLM05CYzc4LXFkN0pmMXBtaDhaei1iVXJ3NDVwTGR2N1ZTdy1qUXpqMFh3VG5KWHY3c0lHZ3ktdEtpbkV5ejdveExFZHRHczRLcWVQb2x6R1o3MmttV3JSTHFBX19hWndFMzJsdklMOXFoRWNvS2R3dUpwZFllN0YtS2lYOTZveWtQY3BBS3ZaQzYtdlQxN2M5Y1doWHhfWTBPQzYxVWpnZUhoX2R6alVkMG9ac3k4R2J6UGF3UnVlRGhGbXdPZnk2MXJqWWkyY2tkR2tfMXd1SHJsaEE?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-03"
   }
@@ -187,12 +187,6 @@
   ]
  },
  "cinema": [
-  {
-   "t": "Najlepsza owsianka na świecie",
-   "d": "2026-12-03",
-   "h": "18:00",
-   "u": "https://www.bilety24.pl/kino/623-najlepsza-owsianka-na-swiecie-169288?id=1014384"
-  },
   {
    "t": "Violetta Villas",
    "d": "2026-12-03",
