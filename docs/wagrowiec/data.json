@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:54:46.790Z",
+ "updated": "2026-12-03T05:40:57.016Z",
  "news": [
   {
    "t": "Nie wymieniłeś opon? Masz problem. Jest ostrzeżenie IMGW dla Wielkopolski!",
@@ -38,23 +38,23 @@
    "d": "2026-12-02"
   },
   {
-   "t": "Marcel Herot z gminy Skoki osiąga znaczące sukcesy w motocrossie",
-   "l": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZy1IbDc5T2V1TjBfMFMwM3QxMHE4NUxOY3FuSjhuNnB0TVdoNkZaUGNKYjVKXzZlZEtVc0xMNVNkYkVicHFOYjRqaEh2WG03bGxDRUpwVHR0LTV3c0dtWGpvMVRFSi1EZ1FQZFNWUkxLdnZYVEN6cjFnbl9OS3NFaUw2VHdrblA5RERHbkI4TGVFN2Q2cWhvZGFYMFcxR3VlYlJFUnA0ZVJBRkpqRlVxRXlROUY?oc=5",
+   "t": "Najlepsze ścieżki rekreacyjne niedaleko Wągrowca",
+   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGVrNGx6VE56cFlZaXpxa1JvYUpWQVBaemdxVmUtZ21oaEFrRFo5T0pVazVGQ0hTZl9fTkFWU19TRmhldmhfLVlGcjgtdTdidFVranF6dnRUem5iZUJWbHVJNHF6RklqYkphX2IwOUlveXNxWDBDNEFvTEc2Y2N0UmFyTTlDMm9rb3lRbzY4RmZfV3JvMWlwZlQ1ZE9JU2dhc3VCdDRVYjhoWmc3RlhWbDlzWVdsM1BuUHpMbHM4NmtmV1RzbUJsbkhOZ1poOF9fQkE1bw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-02"
   },
   {
-   "t": "Najlepsze ścieżki rekreacyjne niedaleko Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUGVrNGx6VE56cFlZaXpxa1JvYUpWQVBaemdxVmUtZ21oaEFrRFo5T0pVazVGQ0hTZl9fTkFWU19TRmhldmhfLVlGcjgtdTdidFVranF6dnRUem5iZUJWbHVJNHF6RklqYkphX2IwOUlveXNxWDBDNEFvTEc2Y2N0UmFyTTlDMm9rb3lRbzY4RmZfV3JvMWlwZlQ1ZE9JU2dhc3VCdDRVYjhoWmc3RlhWbDlzWVdsM1BuUHpMbHM4NmtmV1RzbUJsbkhOZ1poOF9fQkE1bw?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
+   "t": "Pociągi wrócą na trasę z Wągrowca do Gołańczy. Od 13 grudnia",
+   "l": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU2JyT3FlRVpBd0s2QmtmVEY1ZW5zSlJtRU4zeXNGUDlLSnhMYWVZRXdtd29uUmxVM0stR0wwVGtyakFHdmRWN1JLejdQSEtnQnBtVENLbk9CUjBDSjdkWVhZdFVNdHFIVk1WVmF2NzJ5UURMTG5QSEFzVGxIR2xoSmRrRDBOUzFlVW03Qno1RGNCNjJk?oc=5",
+   "s": "InfoBus.pl",
    "d": "2026-12-02"
   }
  ],
  "fuel": {
   "src": "autocentrum.pl, Polska",
-  "pb95": 5.61,
-  "on": 7.01,
-  "lpg": 3.85,
+  "pb95": 5.66,
+  "on": 7.05,
+  "lpg": 3.86,
   "date": "2026-12-03",
   "hist": [
    {
@@ -113,9 +113,9 @@
    },
    {
     "d": "2026-12-03",
-    "pb95": 5.61,
-    "on": 7.01,
-    "lpg": 3.85
+    "pb95": 5.66,
+    "on": 7.05,
+    "lpg": 3.86
    }
   ]
  },
