@@ -1,12 +1,6 @@
 {
- "updated": "2026-12-04T07:51:32.682Z",
+ "updated": "2026-12-04T10:28:25.887Z",
  "news": [
-  {
-   "t": "Grzaniec, iluminacje i magia świąt. Oto największe jarmarki w Wielkopolsce",
-   "l": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMFJmVmZBVVd0RXlnNERiXzB0LTExVm9zamFOaVhJTWRnNEdGcU1yVlNxOWZuVE1NNnYya1VQRW5BSGJHWWxrWERXR29YWUtJQkZXQUlSYmx4RV9XekhlcDdUZVdlUkN6M3BXaTktTkZyV19CaFdjOFlNS1B3Y0dLcUtsVGdQQVNQdWl4QXBCNUgybWJUYUlaLWRIMXNfZ2tJZFc4YzQxVEVCTy1uUWRuOUxyQ0lkZ3ZBci1VY21pT3lCVmVjaFRPX3hWbE1pdzVrbngtOXI0VEpGcXctMzRGMEI5Vmw4bW13V3BlNVp3?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-04"
-  },
   {
    "t": "Wapno. Rada odrzuciła petycję o nagrywanie komisji",
    "l": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVk9PREl6MVB0cEM4RnVVOG1pLWxvY21oQmdSa0lnRGE0OUZlQnNOalluamlFUGNwejZ6WUtUOHVGZHFhQkVNaXJXckdVZ1J2d0VtVGE2OXlOZl80Z1FfTWRUQWkyRGlTUVpqUVl5cW9SY19OOVExcW93Vm4zN2hqWXV2M1pLOGxEVm1ucUNYTUJqUDJGVXFxcGU0T3JwQk1BcVVValdZRkRFVko3a1NqR1hn?oc=5",
@@ -16,6 +10,12 @@
   {
    "t": "Czy spadnie dzisiaj (04.12) śnieg w Wągrowcu? Prognoza pogody na najbliższe dni",
    "l": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcGRsOWNnR2NMMUV0RzZlcUZ6UW03TFktSXFlRjVDdk1ZZGJ0cHh3RU8zMHZOM09qLUVucmxJRkJnVExXNHpLclFjaDVRN0k3Y3VzWE5JWG9Tdkw5cmxrUEFaaXZFRUJEM1N3NnF6Z1VjemFGRTV3eXlES0N2TEViM2NhWEhRNmxQc194Y1NxLUZxTm9zN2FNU0FHRW5TODZOMHBxbmZUaS1rTHM2Um9uU0dfN3ZxNzFCNmFHVmkzOENXU2NX?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-04"
+  },
+  {
+   "t": "Opady deszczu w Wągrowcu. Ile go spadnie dzisiaj (4.12.2026) i w kolejnych 10 dniach?",
+   "l": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY05vcDFVYkpkVnVjRi1ETjhyTlhVendiZzFhVTJMMDZYZzZxY3V5LVRuN09FZGxOazBvMEJUaDRVQjVFNENxVndSMzNuX3lYbFk5Y2EwMU5SU2lCaTBhaUU0dzBLRlJWNURCYXBZenNGYWNYejNvTl92dWRneHBHYXRaTlRkN09aYlFvanJSX1Fxem9DR0c2UEtPeWVrWk5RcWk1MnpRZnhWVU5XeDhMV1QyR3Z3dWctVk5UdjFaOU5MVEV6RVZtekYxcw?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-04"
   },
@@ -985,24 +985,24 @@
   },
   {
    "shop": "Kaufland",
+   "name": "Oferta Kaufland - SUPER WEEKEND",
+   "from": "2026-12-05",
+   "to": "2026-12-06",
+   "url": "https://blix.pl/sklep/kaufland/gazetka/541266/"
+  },
+  {
+   "shop": "Kaufland",
    "name": "Katalog dziecięcych marzeń",
    "from": "2026-12-01",
    "to": "2026-12-23",
    "url": "https://blix.pl/sklep/kaufland/gazetka/540189/"
   },
   {
-   "shop": "Kaufland",
-   "name": "Oferta Kaufland - Non Food",
-   "from": "2026-12-03",
-   "to": "2026-12-16",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/540165/"
-  },
-  {
    "shop": "Lidl",
    "name": "Oferta od czwartku",
    "from": "2026-12-03",
    "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540957/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/541191/"
   },
   {
    "shop": "Lidl",
@@ -1016,14 +1016,14 @@
    "name": "Katalog",
    "from": "2026-12-07",
    "to": "2026-12-13",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540966/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/541182/"
   },
   {
    "shop": "Lidl",
    "name": "Katalog",
    "from": "2026-11-30",
    "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/540750/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/541245/"
   },
   {
    "shop": "Biedronka",
