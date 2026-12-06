@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:15:27.277Z",
+ "updated": "2026-12-06T13:27:00.156Z",
  "news": [
   {
    "t": "Jakie zmiany pogodowe są prognozowane na dziś (06.12) dla Wągrowca? Sprawdź aktualne przewidywania",
@@ -11,6 +11,12 @@
    "t": "Najciekawsze historie i wydarzenia z wczoraj. Oto codzienny przegląd prasy: Wągrowiec (6.12).",
    "l": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQd29DMVg3OEQ0cUF2c1BFOHJzVDJCVWEtbFFJYzl4OVdsSXdjQnllTGQ1a0s5VEY3OUJvVmx3eGxFN0h1cU54dUg2S1pWTXlqM3VXVjRKaW5sUUV2TFpxdVlNc3JRNVhMcTc2Y2hTSXA4NWdZNDdvZkRFNk5nM1FqanFUcjBldVp1OUxBcFF4Nk1QNnlpSFluVkxhN1hPeE5vM056VVBWT0JINWpHQ3U4QkMwUHEwaHhmUWswU0RhRUNRRXBFVjRTY05qeEF0bXJWdEtzRTNtNzJiSTVqLW5xb2ItVElmUXh6Vi0zR2RrbEdoNGREVl94OHFXSQ?oc=5",
    "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-06"
+  },
+  {
+   "t": "Skanujesz kod - historia zaczyna mówić",
+   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmE5eWttOFpQUjRQaHhiTDBVbU5PQThkakI4WmFhTFRuaWZxYkk2WldsUG0weTlQSGZLM2htbmJLSFgtU3Y3N0lvUU43Q3JlX2Zjc2ZmWmsyR3puTDgzcUd3cGlZTHZ4T0lVNmdoTDl3aExOR0NqNW5NR1h6b2E4R3JBQzRsRFRiR0FvSndYbVV1dHhQZnJ3cDhB?oc=5",
+   "s": "Urząd Gminy Wągrowiec",
    "d": "2026-12-06"
   },
   {
@@ -34,12 +40,6 @@
   {
    "t": "Krajobrazowe trasy rowerowe w okolicy Wągrowca",
    "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQlU3YmFIeGs5NWZTQlFrWVBCV2xoMVNLclVsenRnXzFTS1ExanQ4OFpkMjJhN2luSWpObUc1MU40VFc1UGV3YzhrdlpSUnFVaDNzdDlwZmkzckU1Q3d2WllQVDBVWmdhVmRVeTAyYzFfTFJ3ZHRpYjc4X2xwT3hHbkxNX2VZUERUanBPa0lnRmRReXJncnpCbnRMcmtnNWxtTkJEbV9scjdpQW9heVZVLWVmYklsWTkyUjUxTncyM2JkR29neXJ0bXFtZC1VTllINWdIMWpB?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-05"
-  },
-  {
-   "t": "Jakich warunków pogodowych można oczekiwać jutro (6.12)? Sprawdź prognozę dla Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPekplNnVTNE9nODJCblRiUmxnMzJvZ0dPVnZ0bUlyUkVqZTBsQzlrMTBqWXBYNXJlVXB5WTdCaUZ5Q3huTUNfVDJ1Y2RBQmsxRlJIMDlYMG5DRzJaQU50Q0MxTW1GMGoyYmhRM0ZDcFUwU3lBa2pmc3NEZmJoZTNIWmJuaHV4LU1jNTZILXUxQzBaRDRwNXlyT1QyZngzNkozRzhlUFdITTlpdHdZNWdyeHRJNm1qVTRpRzJj?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-05"
   },
@@ -205,18 +205,6 @@
   ]
  },
  "cinema": [
-  {
-   "t": "Chmurka i burza",
-   "d": "2026-12-06",
-   "h": "13:00",
-   "u": "https://www.bilety24.pl/kino/623-chmurka-i-burza-171523?id=1027700"
-  },
-  {
-   "t": "Pikkuli i Świąteczny Renifer",
-   "d": "2026-12-06",
-   "h": "14:00",
-   "u": "https://www.bilety24.pl/kino/623-pikkuli-i-swiateczny-renifer-169277?id=1029307"
-  },
   {
    "t": "Asteriks i Obeliks: Królestwo Nubii",
    "d": "2026-12-06",
