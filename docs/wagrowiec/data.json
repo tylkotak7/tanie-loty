@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:10:07.077Z",
+ "updated": "2026-12-07T01:45:59.128Z",
  "news": [
   {
    "t": "Jakie zmiany pogodowe są prognozowane na dziś (06.12) dla Wągrowca? Sprawdź aktualne przewidywania",
@@ -20,14 +20,14 @@
    "d": "2026-12-06"
   },
   {
-   "t": "Czy Twoje liczby zostały wylosowane 6.12.2026? Poznaj wyniki gier lotto",
-   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVklTYUhUWE9NUUswMHVNTzZ6V2VLcXFweDdwQkdSMEVTRUxqbkwwQnk5bGRlQnNtd25kWGJ2RlJtVk9wMF9ON2ZuVGl2WXBLZzJrSVRvTGZNRlphMFBiOEQ0dmw3WW8xTUhYTnQxNUp0MnVzUzFDd1hpWFdKcF9wNVl5UUxldGFET1c2OTJzRkZaSll0OG9Tc21lR2dCQXBEb0NwWXJmYnI?oc=5",
+   "t": "Jak zapowiada się dzień 7.12? Zobacz prognozę dla Wągrowca",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeVQ3NzN0cTlMT3ZtUzE5cTBoZmU1S0pPS21ORWw1MGt2YXYyX2J2M3g2b2VheTZBVjVIdWdFQ3pNeERoWnFES09tdm1DYjVCaXRqX2dVQ0p2VmFvR3RHZGd2Z1dSbzg0eXk2eDJYNmlBNDVwNG5HS2NEVlFKOTQ2RnFwbXEyRGRKMnRhRVRiZFNSbVJscHZvODJHTXRDaXBSMHdJdS1wcWhTeHVWV2loSmdYbXMzN3ptSnFjTW9rVUNkM292QkFkQ2duVU0?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-06"
   },
   {
-   "t": "Jak zapowiada się dzień 7.12? Zobacz prognozę dla Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeVQ3NzN0cTlMT3ZtUzE5cTBoZmU1S0pPS21ORWw1MGt2YXYyX2J2M3g2b2VheTZBVjVIdWdFQ3pNeERoWnFES09tdm1DYjVCaXRqX2dVQ0p2VmFvR3RHZGd2Z1dSbzg0eXk2eDJYNmlBNDVwNG5HS2NEVlFKOTQ2RnFwbXEyRGRKMnRhRVRiZFNSbVJscHZvODJHTXRDaXBSMHdJdS1wcWhTeHVWV2loSmdYbXMzN3ptSnFjTW9rVUNkM292QkFkQ2duVU0?oc=5",
+   "t": "Czy Twoje liczby zostały wylosowane 6.12.2026? Poznaj wyniki gier lotto",
+   "l": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVklTYUhUWE9NUUswMHVNTzZ6V2VLcXFweDdwQkdSMEVTRUxqbkwwQnk5bGRlQnNtd25kWGJ2RlJtVk9wMF9ON2ZuVGl2WXBLZzJrSVRvTGZNRlphMFBiOEQ0dmw3WW8xTUhYTnQxNUp0MnVzUzFDd1hpWFdKcF9wNVl5UUxldGFET1c2OTJzRkZaSll0OG9Tc21lR2dCQXBEb0NwWXJmYnI?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-06"
   },
@@ -52,10 +52,10 @@
  ],
  "fuel": {
   "src": "autocentrum.pl, Polska",
-  "pb95": 5.72,
-  "on": 6.91,
+  "pb95": 5.76,
+  "on": 6.89,
   "lpg": 3.99,
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "hist": [
    {
     "d": "2026-11-24",
@@ -133,6 +133,12 @@
     "d": "2026-12-06",
     "pb95": 5.72,
     "on": 6.91,
+    "lpg": 3.99
+   },
+   {
+    "d": "2026-12-07",
+    "pb95": 5.76,
+    "on": 6.89,
     "lpg": 3.99
    }
   ]
@@ -876,13 +882,6 @@
   },
   {
    "shop": "Kaufland",
-   "name": "Świąteczna Lista Zakupów w Kaufland!",
-   "from": "2026-11-30",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/540159/"
-  },
-  {
-   "shop": "Kaufland",
    "name": "Mocny Start",
    "from": "2026-12-07",
    "to": "2026-12-09",
@@ -890,10 +889,24 @@
   },
   {
    "shop": "Kaufland",
-   "name": "Oferta Kaufland - SUPER WEEKEND",
-   "from": "2026-12-05",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/541266/"
+   "name": "Katalog dziecięcych marzeń",
+   "from": "2026-12-01",
+   "to": "2026-12-23",
+   "url": "https://blix.pl/sklep/kaufland/gazetka/540189/"
+  },
+  {
+   "shop": "Kaufland",
+   "name": "Oferta Kaufland - Non Food",
+   "from": "2026-12-03",
+   "to": "2026-12-16",
+   "url": "https://blix.pl/sklep/kaufland/gazetka/540165/"
+  },
+  {
+   "shop": "Lidl",
+   "name": "Katalog",
+   "from": "2026-12-14",
+   "to": "2026-12-20",
+   "url": "https://blix.pl/sklep/lidl/gazetka/541575/"
   },
   {
    "shop": "Lidl",
@@ -904,24 +917,17 @@
   },
   {
    "shop": "Lidl",
-   "name": "Oferta od czwartku",
-   "from": "2026-12-03",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/541494/"
-  },
-  {
-   "shop": "Lidl",
-   "name": "Zakupowe inspiracje w Lidl",
-   "from": "2026-11-30",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/lidl/gazetka/539814/"
-  },
-  {
-   "shop": "Lidl",
    "name": "Katalog",
    "from": "2026-12-07",
    "to": "2026-12-13",
    "url": "https://blix.pl/sklep/lidl/gazetka/541182/"
+  },
+  {
+   "shop": "Lidl",
+   "name": "Katalog zabawek",
+   "from": "2026-11-02",
+   "to": "2026-12-24",
+   "url": "https://blix.pl/sklep/lidl/gazetka/540831/"
   },
   {
    "shop": "Biedronka",
@@ -953,13 +959,6 @@
   },
   {
    "shop": "Netto",
-   "name": "Mega oferty w niedzielę",
-   "from": "2026-12-06",
-   "to": "2026-12-06",
-   "url": "https://blix.pl/sklep/netto/gazetka/541479/"
-  },
-  {
-   "shop": "Netto",
    "name": "Gazetka Spożywcza",
    "from": "2026-12-06",
    "to": "2026-12-13",
@@ -978,6 +977,20 @@
    "from": "2026-12-03",
    "to": "2026-12-23",
    "url": "https://blix.pl/sklep/netto/gazetka/540759/"
+  },
+  {
+   "shop": "Netto",
+   "name": "Inspiracje tygodnia",
+   "from": "2026-12-03",
+   "to": "2026-12-09",
+   "url": "https://blix.pl/sklep/netto/gazetka/540255/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Owoce i warzywa - przegląd cen i ciekawostki",
+   "from": "2026-12-07",
+   "to": "2026-12-13",
+   "url": "https://blix.pl/sklep/dino/gazetka/541368/"
   },
   {
    "shop": "Dino",
@@ -999,13 +1012,6 @@
    "from": "2026-12-03",
    "to": "2026-12-08",
    "url": "https://blix.pl/sklep/dino/gazetka/540474/"
-  },
-  {
-   "shop": "Dino",
-   "name": "Ketchupy, majonezy i sosy - przegląd cen",
-   "from": "2026-12-03",
-   "to": "2026-12-08",
-   "url": "https://blix.pl/sklep/dino/gazetka/540528/"
   }
  ]
 }
