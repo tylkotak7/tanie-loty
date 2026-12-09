@@ -1,8 +1,12 @@
 {
- "time": "2026-12-09T03:52:27.122Z",
- "ok": 1612,
- "fail": 0,
- "flights": 2325,
+ "time": "2026-12-09T20:56:22.559Z",
+ "ok": 1609,
+ "fail": 3,
+ "flights": 2309,
  "destinations": 111,
- "errors": []
+ "errors": [
+  "HTTP 403 <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd",
+  "HTTP 403 <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd",
+  "HTTP 403 <!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.01 Transitional//EN\" \"http://www.w3.org/TR/html4/loose.dtd"
+ ]
 }
