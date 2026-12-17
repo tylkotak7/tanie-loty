@@ -1,8 +1,8 @@
 {
- "time": "2026-12-17T05:54:57.006Z",
- "ok": 1620,
+ "time": "2026-12-17T13:03:59.302Z",
+ "ok": 1612,
  "fail": 0,
- "flights": 2321,
- "destinations": 114,
+ "flights": 2315,
+ "destinations": 112,
  "errors": []
 }
