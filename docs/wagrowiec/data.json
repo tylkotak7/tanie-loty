@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-17T13:28:46.415Z",
+ "updated": "2026-12-17T19:48:52.075Z",
  "news": [
   {
    "t": "Wigilia dla seniorów z gminy Damasławek działających w stowarzyszeniach, organizacjach i klubach",
    "l": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUU9zdVdVMEVQam5faWdQMlhCeUNBWE9XMDkwdC05YTRoN3FxVkJoZnN5a01WTWVTUmN0OGJ0aHZieDFsdzVISld3MGlGR1ZXUjRZeG9DSmdheWpMWk5keFprbzdVVFppalVDNkJXMjNFWEx2SFM4eDRzVnI4M1l1RUJvN0swdVZYSW9pUVlfenBsXzlFb2NZN1JpNjI2amlhSjl0LXB5RExRYlpFdXVxWFh6ZTI0dTZhekhITHN1WkQ0MEc1azE1ZXF2cnZQeFVCb09ndTE4OUlLY1c4QXA4?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Rada Miejska przyjęła budżet na 2027 rok. Jakie będą środki na drogi, szkoły i plażę?",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRkQ1WFYtemNOWmVNdWhXQWV5TlZrSTQ3enlIQVhjajBtS1NNQVNXNEs3azdMbnBjdHdVeWFZRFc3YjNIZGtzNjRtZDBfb1ByemRSWGh5bU8tYWZYWDBzWHhFQVBpMjloZ0pZWUVNSFpKd0ZKU2VLUjJjaWtncjVZQUVfX1RILTRWNVlta1d0ZmNYZ19WSkxRbU9GUk9pUDI3cTJNTDU0bmE5d3p0MGR0T1YycS1uUlVGdC1TUGZzc1JMbTlNQkUySkpITFY?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Poznaj rezultaty losowań lotto z 17.12.2026. Dowiedz się, czy masz powody do radości",
+   "l": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaWtKRDdWSzd1VTRFRWd3WWVPQTFDd1hIaGFwZEptZVFtcmVfb0JTVEJlZUZ0bkMtQ1E5MllZYXM0bFV2cFhPNTFCTGFtWE9OcGpCRkdUQjlfWUZhUWJ3UHdTU3ZxS05RUDBVaTA1Z0MtczA2amRPWkJPT0xVLVoyRXFpZkdvOThNT2NZLUZfXzB2NWhudm40aHZIY05iMlFoellld0xPYk1jR1NaZ0JDdV9FdHlpSzA?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-17"
   },
@@ -14,39 +26,27 @@
    "d": "2026-12-17"
   },
   {
-   "t": "Spółdzielnia energetyczna w gminie Wągrowiec – zapraszamy na spotkanie w Łeknie",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGo3UnRhWi1acEVtYkIySGhwRGVzdFo4OHpjZ1JHbjZTbFhtN01SNnBjdC15ZWhCamZ1TnJlYmk5Ry1qOEZlRjZmY3Z0bjM3VzhfcFJSZlRzU1JvcEtqdW42ZDZ6QnBtX3VWd0h6a3lzblFfdzlDWTd0Z1pLSFFHSmZHOU9uLUh4Umh6dnYxQnA2NkVXQ0hhY3NkeHltNkRPUW1BTWcyLVJLVmxCUDhGaGZqZ1YxT1YtTzZ4Qg?oc=5",
+   "t": "Awans zawodowy nauczycieli – uroczyste wręczenie aktów nadania w Gminie Wągrowiec",
+   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNXZZM0tzMFU3SW53aDYzVV9oMlRwMG9aZUhaY2ZhblB4V21wY0RwcjVrbVpNeE4ySl9mSzJxanhyOFk1RThWSHBqZkR3V2k1eGZaSC1hdl9CbnRBYlFqcmVlUExaS1I5bXhpTVVPRWRBOTZwMHd0Rm51ZmdtVW05SWEzT2dZMWFLN2N2VWtUN2VzQVlfd3JoTzdzaTVfY2hHRXpmX2J1aWhXcU5yUzlRZzIzemdoT3RyY0t4TA?oc=5",
    "s": "Urząd Gminy Wągrowiec",
    "d": "2026-12-17"
   },
   {
-   "t": "Dowiedz się, o czym najczęściej pisały media. Podsumowanie prasowe: Wągrowiec (17.12).",
-   "l": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZDNuS2EwYVZ3U0RZaldRWkJmR3Vja2JvaWFMSS1SYkdrd1ZCbWFna3FYaXZzM08wRVEySmdOblVZNnJBaHpTa2E3NlVlZmtLcFFQYW5tbGpYaE1hSGVZel9tZ08wb3czRmh1LVpfVmtuOWpaSzRpekhEaXA3V3lYQVRtNkhiUG8tZlhtWTY1OHZRRDZJcjUyQm5FbktjZEY3S3RMRXBuMlZNSnJIb3pUQmd4bGZsUEpXWGtWQ0h1dmtRaGFhYlM2WjFqVHpTUDRpZl9HdkJvcXItVF95X18tUWlldWV1Z3NB?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-17"
-  },
-  {
-   "t": "Spotkanie świąteczne dla emerytowanych pracowników Urzędu Miejskiego w Wągrowcu",
-   "l": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjdtSlgzSms5cmNKN1lydE9KYjJ5WFV0NHB4MkRmakNHamxYU1lQZDdMMHdvTHFIcm9yTU5EYXZqTUM4SEVJN2xEVC1ZYlNHY2RjNFpQaGlIcGExSjNudHdUOWhfX3NSYjhkWEhUOUwtaGN4X3lDalFmTW1WeWJrV2xNMzdkQ3VpVTJIM3dzaWRyWXNxTE13bmpPdmdWQzRaLURaUjc4c2dfamR5cHhvQjBOOV9ILTNhTzhPZm83eHM1MVVOMmJ1Vg?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-17"
-  },
-  {
-   "t": "Lokalizacja punktów zatrzymania autobusów komunikacji zastępczej na odcinku Murowana Goślina – Wągrowiec",
-   "l": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdHhQc043Y1pLdFM3QW9jZWhDelhSakhiMGlhamdxbl9iQlVPYTFCRTZGOXFGTndLNURmR1BVMEI0emFCZlc0aGxTUVo4YWFhWE0xdGNIRjhhbXgyXzlqbU1uMEdwRk9ZSnRZMER5Q1hVZGRQNDM3bmt3V25TS1lEVWUxMFNvX3Z4Q1hlYUs3cjBQWGZSSnFtb0NJdWt0aFY1aElMNlRzQ1lvS3VZVEVVcjJaRVNRbEIteV9JS0NuTVdtNWJueGtOUFBqd0YwZWF0Y1ZSZ0VILUhFX0lmR0hrV0YxRlBnUQ?oc=5",
-   "s": "Koleje Wielkopolskie sp. z o.o.",
-   "d": "2026-12-17"
-  },
-  {
-   "t": "Betlejemskie Światło Pokoju dotarło do Wągrowca",
-   "l": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUlFSEFZaTdYNWFQdjEzMEFnQzY1b1pRdGhxMTRBanIzNzBFMDFfMmtSbFVkc3ZGV2l3dEdDNkF1MHdlMUJXTENkMDE2cHA3ZzlvUjhoSC0yQzNhazU4OFZ6Y3hUYi1PZUVHa1VtbkpDcGNPakJJUmpLSDFVU0J6M1FSTllpVGF0bU13RnBRZVlidUo0WnVsZzk0SDJ3dw?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
+   "t": "Legenda o Paulu i Pauli - Wągrowiec - Repertuar kin",
+   "l": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQlI2UVJJZ2lPMklxS01vejNmUG9JRllzaXJiNFl1T2Qwd1d5UFJGa292aHVXVi1PWm9rTkY4eC1oSDVLbEtkY3M1RS1NZm5UVHB6YUIya1lfZERTV2FZWGsyWEhLS1Qwb0gzc1FtQnZWTE9LcVUtdXBDNGRDeWlOdWxQZjlqZ2xxSm1HaG5xS3h1UQ?oc=5",
+   "s": "Filmweb",
    "d": "2026-12-17"
   },
   {
    "t": "Znamy laureatów jubileuszowego konkursu „Sztuka Ludowa Pałuk”",
    "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZHVhWDVlZUp1SWVJTExPSWJTUzRKczRNZEo0Mkx5U2pQNHFPVXI1MUFvdlRueHZITzIweWRyZXlBVXk4Smw1NXYtMDE1WElWRHB5WWxUdWNFbmZ1TWRSTmlzMlZsR1VaZXh3di0xa1lKOWRYS0FUWlNLTWJFY18zUm5nejlRWUZDR2ZIclNydXJRdkM0WHNmb2FiVG1CWnhf?oc=5",
    "s": "Oficjalna strona Miasta Wągrowiec",
+   "d": "2026-12-17"
+  },
+  {
+   "t": "Spółdzielnia energetyczna w gminie Wągrowiec – zapraszamy na spotkanie w Łeknie",
+   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVGo3UnRhWi1acEVtYkIySGhwRGVzdFo4OHpjZ1JHbjZTbFhtN01SNnBjdC15ZWhCamZ1TnJlYmk5Ry1qOEZlRjZmY3Z0bjM3VzhfcFJSZlRzU1JvcEtqdW42ZDZ6QnBtX3VWd0h6a3lzblFfdzlDWTd0Z1pLSFFHSmZHOU9uLUh4Umh6dnYxQnA2NkVXQ0hhY3NkeHltNkRPUW1BTWcyLVJLVmxCUDhGaGZqZ1YxT1YtTzZ4Qg?oc=5",
+   "s": "Urząd Gminy Wągrowiec",
    "d": "2026-12-17"
   }
  ],
@@ -272,30 +272,6 @@
  },
  "cinema": [
   {
-   "t": "Avengers: Doomsday / 2D DUB",
-   "d": "2026-12-17",
-   "h": "16:00",
-   "u": "https://www.bilety24.pl/kino/623-avengers-doomsday-2d-dub-170210?id=1020430"
-  },
-  {
-   "t": "Igrzyska śmierci: Wschód słońca w dniu dożynek / 2D DUB",
-   "d": "2026-12-17",
-   "h": "17:00",
-   "u": "https://www.bilety24.pl/kino/623-igrzyska-smierci-wschod-slonca-w-dniu-dozynek-2d-dub-171503?id=1027614"
-  },
-  {
-   "t": "Koniec imprezy!",
-   "d": "2026-12-17",
-   "h": "19:30",
-   "u": "https://www.bilety24.pl/kino/623-koniec-imprezy--171624?id=1028485"
-  },
-  {
-   "t": "Avengers: Doomsday / 3D DUB",
-   "d": "2026-12-17",
-   "h": "20:00",
-   "u": "https://www.bilety24.pl/kino/623-avengers-doomsday-3d-dub-170211?id=1020435"
-  },
-  {
    "t": "Chmurka i burza",
    "d": "2026-12-18",
    "h": "15:00",
@@ -326,28 +302,28 @@
    "u": "https://www.bilety24.pl/kino/623-narodzenie-krola-zero-a-d-napisy-pl-171779?id=1029741"
   },
   {
-   "t": "Buddy",
-   "d": "2026-12-18",
-   "h": "20:00",
-   "u": "https://www.bilety24.pl/kino/623-buddy-171780?id=1029751"
-  },
-  {
    "t": "Avengers: Doomsday / 3D DUB",
    "d": "2026-12-18",
    "h": "20:00",
    "u": "https://www.bilety24.pl/kino/623-avengers-doomsday-3d-dub-170211?id=1020447"
   },
   {
-   "t": "Chmurka i burza",
-   "d": "2026-12-19",
-   "h": "15:00",
-   "u": "https://www.bilety24.pl/kino/623-chmurka-i-burza-171523?id=1027705"
+   "t": "Buddy",
+   "d": "2026-12-18",
+   "h": "20:00",
+   "u": "https://www.bilety24.pl/kino/623-buddy-171780?id=1029751"
   },
   {
    "t": "Hokus: Królestwo magii",
    "d": "2026-12-19",
    "h": "15:00",
    "u": "https://www.bilety24.pl/kino/623-hokus-krolestwo-magii-171776?id=1029711"
+  },
+  {
+   "t": "Chmurka i burza",
+   "d": "2026-12-19",
+   "h": "15:00",
+   "u": "https://www.bilety24.pl/kino/623-chmurka-i-burza-171523?id=1027705"
   },
   {
    "t": "Ebenezer Scrooge. Opowieść wigilijna / 2D DUB",
@@ -368,16 +344,16 @@
    "u": "https://www.bilety24.pl/kino/623-narodzenie-krola-zero-a-d-napisy-pl-171779?id=1029740"
   },
   {
-   "t": "Buddy",
-   "d": "2026-12-19",
-   "h": "20:00",
-   "u": "https://www.bilety24.pl/kino/623-buddy-171780?id=1029752"
-  },
-  {
    "t": "Avengers: Doomsday / 3D DUB",
    "d": "2026-12-19",
    "h": "20:00",
    "u": "https://www.bilety24.pl/kino/623-avengers-doomsday-3d-dub-170211?id=1020448"
+  },
+  {
+   "t": "Buddy",
+   "d": "2026-12-19",
+   "h": "20:00",
+   "u": "https://www.bilety24.pl/kino/623-buddy-171780?id=1029752"
   },
   {
    "t": "Hokus: Królestwo magii",
@@ -624,6 +600,18 @@
    "d": "2026-12-30",
    "h": "20:30",
    "u": "https://www.bilety24.pl/kino/623-buddy-171780?id=1029750"
+  },
+  {
+   "t": "Razem czy osobno",
+   "d": "2027-01-15",
+   "h": "20:00",
+   "u": "https://www.bilety24.pl/kino/623-razem-czy-osobno-173421?id=1039492"
+  },
+  {
+   "t": "Wiklinowy mąż",
+   "d": "2027-01-28",
+   "h": "19:30",
+   "u": "https://www.bilety24.pl/kino/623-wiklinowy-maz-171738?id=1039328"
   }
  ],
  "leaflets": [
@@ -674,7 +662,7 @@
    "name": "Katalog",
    "from": "2026-12-14",
    "to": "2026-12-20",
-   "url": "https://blix.pl/sklep/lidl/gazetka/544353/"
+   "url": "https://blix.pl/sklep/lidl/gazetka/544530/"
   },
   {
    "shop": "Lidl",
@@ -688,28 +676,28 @@
    "name": "Od środy, Z ladą tradycyjną",
    "from": "2026-12-16",
    "to": "2026-12-19",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/544227/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/544545/"
   },
   {
    "shop": "Biedronka",
    "name": "Od środy",
    "from": "2026-12-16",
    "to": "2026-12-19",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/544224/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/544539/"
   },
   {
    "shop": "Biedronka",
    "name": "Od poniedziałku, Z ladą tradycyjną",
    "from": "2026-12-14",
    "to": "2026-12-19",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/544236/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/544548/"
   },
   {
    "shop": "Biedronka",
    "name": "Od poniedziałku",
    "from": "2026-12-14",
    "to": "2026-12-19",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/544233/"
+   "url": "https://blix.pl/sklep/biedronka/gazetka/544542/"
   },
   {
    "shop": "Netto",
