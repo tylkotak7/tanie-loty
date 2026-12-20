@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:55:57.845Z",
+ "updated": "2026-12-20T05:19:35.272Z",
  "news": [
   {
    "t": "Do kogo należy Borys? Sąd orzekł przepadek psa, ale nie wiadomo, kto ma o nim decydować",
@@ -52,9 +52,9 @@
  ],
  "fuel": {
   "src": "autocentrum.pl, Polska",
-  "pb95": 5.8,
-  "on": 6.76,
-  "lpg": 3.93,
+  "pb95": 5.94,
+  "on": 6.74,
+  "lpg": 3.91,
   "date": "2026-12-20",
   "hist": [
    {
@@ -215,9 +215,9 @@
    },
    {
     "d": "2026-12-20",
-    "pb95": 5.8,
-    "on": 6.76,
-    "lpg": 3.93
+    "pb95": 5.94,
+    "on": 6.74,
+    "lpg": 3.91
    }
   ]
  },
@@ -579,6 +579,13 @@
   },
   {
    "shop": "Lidl",
+   "name": "Oferta od poniedziałku",
+   "from": "2026-12-21",
+   "to": "2026-12-24",
+   "url": "https://blix.pl/sklep/lidl/gazetka/544899/"
+  },
+  {
+   "shop": "Lidl",
    "name": "Oferta od czwartku",
    "from": "2026-12-17",
    "to": "2026-12-20",
@@ -597,13 +604,6 @@
    "from": "2026-12-14",
    "to": "2026-12-20",
    "url": "https://blix.pl/sklep/lidl/gazetka/544818/"
-  },
-  {
-   "shop": "Lidl",
-   "name": "Katalog zabawek",
-   "from": "2026-11-02",
-   "to": "2026-12-24",
-   "url": "https://blix.pl/sklep/lidl/gazetka/542646/"
   },
   {
    "shop": "Biedronka",
