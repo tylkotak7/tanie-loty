@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-22T19:28:30.182Z",
+ "updated": "2026-12-23T01:29:39.847Z",
  "news": [
+  {
+   "t": "Nad ranem zginął 31-letni mężczyzna, sprawca uciekł. Policja szuka świadków i nagrań z kamer",
+   "l": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOcGRWMUU0M2ozZ3h4cFhCM3pWVU1sOW0yQm1sYjNyYXJBOEdKbXNjdHhOUGJGT0plcXh6ejQwTFJ4VFFscFJVRXVXTzdFWTYtRUJqY1UwdTRkVWtybi1zT3V4U2VSZUJxdHpXUWJab0NmWTJvd2tzcUx4aDJyazhnbVFMQmt2YUtwa2paVDBtRWtJMFVyVUxQZk1FQ0dlaFJWOG51Q0dwcHBpdzlwWF9QRVpReVNyMXE0Z0FIc2lCUG1uVGg3VDI0c3d4ODM?oc=5",
+   "s": "Okno na Wągrowiec",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Bilet do Poznania drożeje od stycznia. Ale jest sposób, by zapłacić mniej niż dziś",
+   "l": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVUEtZUQ2aFh3QkYzdXJHczJHMFgxWUE2eGhzVkRyMWpUSDAxeGtWVVVDbXRLMTRIdGd1dGV4SkhuYTlHUGVRNUkzSUtGaTA5THRYQ3V4Y0ZQNTJMdFRRSFFvNFZSSW15azJJcjZZaFBNWmFMTjNsWlpxLTRaanh0c0VjdTFFazBMZkNxYkllWmo1QmU1Sll3eG9jSkw0YUxobnJ3cHZHQkFJek5n?oc=5",
+   "s": "Okno na Wągrowiec",
+   "d": "2026-12-22"
+  },
   {
    "t": "Nowa ścieżka edukacyjna przy Ośrodku Edukacji Leśnej Nadleśnictwa Durowo",
    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVXk3MVlzR0tsQmxyNmFVY0p6ajloX0RyQ3ZzcWdvU1dhMFJpX3lYU3Q2NkRGZzl1Vm9MQVRqbW80OW55VUhIWUJhazNZVXE2SXhSMDFyRnV6U2l6aXROTGRsTzNtSUdZN3NEZUZHXy1NRGlXdDZkWXR1Zm1BOUN4c2wxV3VaQUVkbGVRSi1JZVVMVTlMbm01aFNRVU9tc1lFaW95Qmo0YlktMTg0aWpEUlJ0d29SRWdBQ2ItQk5uTQ?oc=5",
@@ -14,48 +26,36 @@
    "d": "2026-12-22"
   },
   {
-   "t": "Wyniki losowań liczbowych z 22.12.2026 już są. Sprawdź swoje liczby",
-   "l": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYmRzMDlIZk9hMUFXX2hBQkE4blVQd2pIM21UNm0tRlRLMi1yMDBrS1FXTHhaLTVvcy05QzZRd3RuNWNfdEQtR2U5QjNrOUJuNnVHaldSNmJ6Z1VQSnM0V1VqWHhCZnFlMFlPU2lmb1loZHJra1Y5MVo1VkUwajk3YzY2TWFwQ2ppUWFtVnFwVXAzaTFSUWNqSXNiNjZGb3BNQ2lhRzJYcEhKcFhWRjRpb2FqY19KLTBoQlRWUEZ1UUxkTTF4dktRQWJtdnItTXJXNFhIU1ZPOUJJdw?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Przejazdy kolejowe w Gołańczy zmienią kategorię. Co to oznacza dla mieszkańców?",
-   "l": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQQ095dERtX2VpMXE4Vzc4cXlseDhsQXppV1MyLUExS21GTzdPWnQ2aHpBc2ROWGRGNGEycXV0aTI2cFZOSnY5NUR1TUJmbjljU0F5UE4wVzMwTG1FcWJLb240UFAzaGxBZ3BWbk5KZkdTOW94Z1AzZVZOWGQtd19jUnF4c1VMNmt0Mm9tZVRaOXNOdmpLT1FaZXVLLUhzNHFnNGhWbnlBaXNrSUdyT2dCWHd0VDVpYzBUMnRVRzVHcVJHM1Frcmc?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Elektryfikacja linii kolejowych w Wągrowcu w planach PKP PLK do 2035 roku",
-   "l": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLW5xWXZPRU0xem9oM0Q2c0FhbGMyYXFHaWp6X0NSZXhHejdIV0FUWWM1Rk5zdnpYZDNub2twY3dnTHJodng1b1Y2UHpXV3MxZkp2Q1EwenF2OG9Pbjg2dmstV1U0Yk85VllDTjN0a1NTRXVPZk8zT2FvMG1lUWFqa21uOXlEY0dOS01oVkNCYWsxZGluMlpOdm9Kb0NSNkNLQXFCaVJNNEV4QXlrcVJTQTF1aw?oc=5",
-   "s": "Oficjalna strona Miasta Wągrowiec",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "PODSUMOWANIE EFEKTÓW WDRAŻANIA LOKALNEJ STRATEGII ROZWOJU STOWARZYSZENIA “DOLINA WEŁNY” - 2024-2026",
-   "l": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU0gxc2R4eXFQQTFqN0F3VDBsdjl5R2xOYzlYQkdSRC1IWnJPYUh5QnRuZGg5Uk80UVpQWFYtZ3dfaXg3YVFpZXZiSTU4eExFWktLMnVNSUNOa3Y0bGdZdl9McjZIaGFrRFgzbzI2UzV6TlUta3RTdXFhTUxfTUF6czUxeXNKazY5SDlaemNYMGdHSEg5M2VMSHFSOVpURkFISlJxVUVnTHo3UUtDT3dMTVhQWC1YZk5FdEFJVA?oc=5",
-   "s": "Urząd Gminy Wągrowiec",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Pociągi wracają na trasę Wągrowiec – Gołańcz!",
-   "l": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRVY1M0RyWURhMm9aQ0RVajlBZk5rWWlWSURNUEVBd1pKYy15QUZsUnJUZHBOZDZTNnRkbTFEM1FxZ19kOUREQzBybDJCdWFXZzByNHAwSVBRYW9fMmVVUFB0Yk1mcEZvczRLZElSSVZ0aGxzc3RBRlFZOGtENXppNkhyVFRidl9MWVhfZVktSDh4aWR0TEE?oc=5",
-   "s": "Koleje Wielkopolskie sp. z o.o.",
-   "d": "2026-12-22"
-  },
-  {
-   "t": "Starosta NIE CZUJE SIĘ WINNY KORKOM w Wągrowcu: To nie my, to koniec roku",
-   "l": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVRSaXFFQ0FWaE1feWozZDdYYmQ1RVBwYXktck4yclJZdm1KeTlLN3BJY0JpclNiQ3BGMnc5OFdkWkJBeEE5SExsOV96N0xkR01OS05hdElTd1NIOEhablJySFNRb0NmRU9wMTBOVjFDSTI4UzFKQWJpUUFXeV8wR3JGN2o0Yjd6c1FTT3F4YTFSQ1hiUGx3em5ZanEtVWN0?oc=5",
+   "t": "OSTATNIE POŻEGNANIE: Odeszli od nas Maria Lubańska, Piotr Wojtusik i Tadeusz Kaczmarek",
+   "l": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZF8zb0ZZM0VMZC1pTEw4T3ZwNWY0Z29YMnZ2dXJTVW1XZWRrU1phOWxJOXJUWHlnd0JRUmNzcF9FMDM0bDdHZ0hZSkRsZmJBX3NWTm5qeFNSZE15d3lmTnFOQVNhZEc3eU0yNy1SMTMxTTJ0YTRZeVR4NXRSWkpXQ0hZXzRKVEtaLVd4bm5jY0JEem5wd2gwWnhB?oc=5",
    "s": "Okno na Wągrowiec",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Przekonaj się, czy wygrałeś w lotto. Sprawdź wyniki losowań z 22.12.2026",
+   "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUWpqYUhoMjZNSEpIamd1VkxUVUE3d3hIMm9vNWR5enpfWlAzLWdvMEIwdWFUWXZycXJ5RDVOZXBOSndON2ZZMUVGckloV3BRdU44VXdaTzFmXzhKcUZyVmVxSzQ0TXdRN3BCLU14ODNuM0V4TV9URGd0SGo1dWY0OUxWVnFMUUQtZnk4UjU3TmpnOTBrMkR4aGRRM2t2YnNKM2x4enZyYThJQnhvNHFmd1lSbVZxSnRUa2FMNmxQR3BESXRkN1JqT3owazA5NENoYkl5MnB3?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Poznaj rezultaty losowań lotto z 22.12.2026. Dowiedz się, czy masz powody do radości",
+   "l": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOelJTZ0xOa1BEQUZqT05zRjlYbVNtcHJta1hmUFY3akkydXA0SFBtTG12dGM4YXgyWExpMG1SamdLUnllR1ZmQUZHWElJaDBXd2lUUGVYeE5iM3dqbFNwb2ZuakRYNzRlbEZtQ3E5cDFBeDFrakdJbXNmWlZoVmJEOUZwU2phSVhhdlNYMVNEUE50SWJEQk5GOUlodERnRGxvNldtREp3bFVjakJCR1lWUDVQNDdEbkdRTDZmcWZ0cWtQQQ?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-22"
+  },
+  {
+   "t": "Sprawdź rezultaty losowań z 22.12.2026. Może właśnie czeka na Ciebie wygrana",
+   "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa1hsbzF2MnNYR0htSmxOZ29JdmNhX0dQNXNZMWN2VEFCUWFpVUVpeHloZGdvbGhPbWpraWJBMmUwODA3ZEg2LWRSbXVqUE5xUFllSllXei04cDd1YnNYV1B2QVpaOW9Hd2NFZXlGVnYyT1k5S1BCTVExdmFKRWFsVFJjWDlsQ1J0NUQyQ1VvUU9HV2VxUTMyd0Nkdkk3Zmg5QkhTdDJDcGhCUktuT2tydU5Ld3NmN29IS1hHdUVVWE02OXB4dzlsOTdGUFhMZG1sbG5oWERn?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-22"
   }
  ],
  "fuel": {
   "src": "autocentrum.pl, Polska",
   "pb95": 5.89,
-  "on": 6.68,
-  "lpg": 3.89,
-  "date": "2026-12-22",
+  "on": 6.75,
+  "lpg": 3.87,
+  "date": "2026-12-23",
   "hist": [
    {
     "d": "2026-11-24",
@@ -230,6 +230,12 @@
     "pb95": 5.89,
     "on": 6.68,
     "lpg": 3.89
+   },
+   {
+    "d": "2026-12-23",
+    "pb95": 5.89,
+    "on": 6.75,
+    "lpg": 3.87
    }
   ]
  },
@@ -1277,17 +1283,17 @@
   },
   {
    "shop": "Dino",
-   "name": "Filet z piersi kurczaka - oferta na 22.12",
-   "from": "2026-12-22",
-   "to": "2026-12-22",
-   "url": "https://blix.pl/sklep/dino/gazetka/545253/"
-  },
-  {
-   "shop": "Dino",
    "name": "Owoce i warzywa - przegląd cen i ciekawostki",
    "from": "2026-12-21",
    "to": "2026-12-27",
    "url": "https://blix.pl/sklep/dino/gazetka/544752/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Wystrzałowo Nowy Rok 2027",
+   "from": "2026-12-15",
+   "to": "2026-12-31",
+   "url": "https://blix.pl/sklep/dino/gazetka/543810/"
   }
  ]
 }
