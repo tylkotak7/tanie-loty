@@ -115,7 +115,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
  .kadr h2{grid-column:2;font-size:clamp(46px,5vw,88px);align-self:end}
  .panel{grid-column:2;min-height:290px;justify-content:flex-start;margin-top:24px}.panel p{font-size:21px;margin-bottom:20px}.panel h3{font-size:36px}.licz,.pora{margin-top:14px;font-size:17px}
 }
-.me.bez{height:auto}.me.bez .kadr{position:static;height:auto}.me.bez .licz,.me.bez .pora,.me.bez #lampa{display:none}
+.me.bez{height:auto}.me.bez #omnie{top:0}.me.bez .kadr{position:static;height:auto}.me.bez .licz,.me.bez .pora,.me.bez #lampa{display:none}
 </style>
 <section class="me" id="pokoj" aria-label="O mnie"><span id="omnie"></span><div class="kadr">
   <canvas id="plotno" aria-hidden="true"></canvas><div id="kropki"></div>
@@ -305,7 +305,7 @@ addEventListener('click',async e=>{ const a=e.target.closest('a[data-wjazd]'); i
     let kopia; if(z.videoWidth){kopia=document.createElement('canvas');kopia.width=z.videoWidth;kopia.height=z.videoHeight;kopia.getContext('2d').drawImage(z,0,0)}else{kopia=new Image();kopia.src=z.currentSrc||z.poster||z.src} k.append(kopia); document.body.append(k);
     await k.animate([{left:q.left+'px',top:q.top+'px',width:q.width+'px',height:q.height+'px',borderRadius:'30px'},{left:0,top:0,width:innerWidth+'px',height:innerHeight+'px',borderRadius:0}],{duration:650,easing:'cubic-bezier(.6,0,.2,1)',fill:'forwards'}).finished }
   $('zaslona').classList.add('on'); await new Promise(ok=>setTimeout(ok,360)); a.dataset.juz=1; a.click(); delete a.dataset.juz; setTimeout(posprzataj,2500) });
-const bez3d=()=>{P3.classList.add('bez');P3.style.setProperty('--o',1)};
+const bez3d=()=>{const tu=location.hash==='#omnie';P3.classList.add('bez');P3.style.setProperty('--o',1);$('opis').innerHTML='<p>Dopiero zaczynam swoją przygodę z AI. Wymyślam gry i apki, a potem buduję je z jego pomocą, jedną po drugiej.</p>';if(tu)$('omnie').scrollIntoView({behavior:'instant'})};
 const wczytaj=async()=>{ laduje=true; try{
   await new Promise((ok,zle)=>{let n=0;for(const f of['three.min.js','pokoj.js']){const e=document.createElement('script');e.src='pokoj/'+f;e.async=false;e.onload=()=>{if(++n===2)ok()};e.onerror=zle;document.head.append(e)}});
   pokoj=await Pokoj({sekcja:P3,plotno:$('plotno'),miejsce:$('miejsce'),kropki:$('kropki'),rzeczy:RZECZY,klik,spokojnie,baza:'pokoj/'}); P3.classList.add('zywy'); pokoj.pogoda(pogoda); ustawPore(); pokoj.odrazu(); popros();
