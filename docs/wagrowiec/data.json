@@ -1,9 +1,15 @@
 {
- "updated": "2026-12-27T19:53:20.132Z",
+ "updated": "2026-12-28T01:22:24.812Z",
  "news": [
   {
    "t": "Herody ponownie przeszły przez Siedleczko. Tradycja, która łączy pokolenia",
    "l": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNa0U5UHNjeHNnMHRuWC14RmpNeUZ6bFZQUGtjS0VFUS1tNDhHMl9iUllnTkItWEVlclNtMW9HRTExWmtEZEFBcGJ4RDV6cWk4TFBfN3llanc0YnloYm1Hb0ctd0ppdUdjOG92WVFtc0xfUXRITEQ2ci1DaHJ5UDhwcWtzMFVGQTJBNERKV3lQXzlJNEpFLUYzZkFucGszNHRiQS1sRE9QaVkzWlhPcUlVWDdyZjJla25fU2xjQTVvbw?oc=5",
+   "s": "Wągrowiec Nasze Miasto",
+   "d": "2026-12-27"
+  },
+  {
+   "t": "Poznaj wyniki lotto z 27.12.2026. Sprawdź, czy udało Ci się coś wygrać",
+   "l": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPS3VJYVZZSElROVY1UnpMWmVoaHNFekJjNlpkWlpjVkhTbEU2czdLX2wwY3dBT1NYMjdWelhHV0tkOGVIZTJjVnpORk1ITVVkcEdHZ2lfdXVLamt6aklhNDVLSlJoRWhxQjBrc0pIVTQwbUI1dnVuZGZHaElzR3V6TmN2dlRXTTBGdFBwX2d5ZkhxN3lvTFg3Z3M0SVAwSUNnVmZHeDVBc2VHMUpfUjZXcGoyUmVXZVFwaHkxSlNmaDFLb0VKeWdR?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2026-12-27"
   },
@@ -26,12 +32,6 @@
    "d": "2026-12-27"
   },
   {
-   "t": "Czy Twój zakład okazał się trafiony? Poznaj wyniki losowań z 26.12.2026",
-   "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLU5kX0FQNC1XSWVmWW1raDVKS3lycFBNaUhEcFBOUkRGWjZxSU1VSkEzdWxmaThuNnRlRjBOb0ptbFdWWVExWFkxT2IzMGNoVzBNbHZ6R0VnMHA4WUFOenV5clhQYlhjLWRrNUFWaV9KSHVHVnBtMUR3d0xZRGhUbmlPOVR2NjFHdUtlZks5aXN5LTR3MEJHbE1sVkljYXAtb1k1ZzktMXkzOS10anV5bHlYejB2RVdu?oc=5",
-   "s": "Wągrowiec Nasze Miasto",
-   "d": "2026-12-26"
-  },
-  {
    "t": "Czy los był dziś po Twojej stronie? Poznaj wyniki lotto z 26.12.2026",
    "l": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3E2UGZpdnFfR25WTG9Na2tBWjlpbk5Ldk9wV3NFQVpDMjh6U3YtV0hFbG9NRVlxU3BBUFgyVU5jVzZsSlNmVGk2RlhvZGtIVGluOHM4eU5rZ2ZtTTdQTDE5c2pJUHEzLUp6NC1iQkgxVE1EZ2wyTk9YVDMzTGg3TlRaWloxcTlneXBNUldxcW1NaC1DcUg5MkRsMUF0NWRxUEh1ZXNYMUVwckRlbDRGU1NSTUJzbGtI?oc=5",
    "s": "Wągrowiec Nasze Miasto",
@@ -52,10 +52,10 @@
  ],
  "fuel": {
   "src": "autocentrum.pl, Polska",
-  "pb95": 5.85,
+  "pb95": 5.96,
   "on": 6.81,
-  "lpg": 3.86,
-  "date": "2026-12-27",
+  "lpg": 3.89,
+  "date": "2026-12-28",
   "hist": [
    {
     "d": "2026-11-24",
@@ -260,6 +260,12 @@
     "pb95": 5.85,
     "on": 6.81,
     "lpg": 3.86
+   },
+   {
+    "d": "2026-12-28",
+    "pb95": 5.96,
+    "on": 6.81,
+    "lpg": 3.89
    }
   ]
  },
@@ -293,11 +299,11 @@
    [
     "Mini Lotto",
     [
-     2,
-     6,
-     17,
-     19,
-     36
+     13,
+     15,
+     36,
+     37,
+     42
     ],
     []
    ],
@@ -318,14 +324,14 @@
    [
     "Ekstra Pensja",
     [
-     2,
-     10,
-     17,
-     19,
+     1,
+     11,
+     18,
+     26,
      29
     ],
     [
-     4
+     2
     ]
    ]
   ]
@@ -596,16 +602,16 @@
    "u": "https://www.bilety24.pl/kino/623-wanda-i-jej-banda-171786?id=1040569"
   },
   {
-   "t": "Kroniki lasu. Wildwood",
-   "d": "2027-01-07",
-   "h": "15:00",
-   "u": "https://www.bilety24.pl/kino/623-kroniki-lasu-wildwood-173401?id=1040585"
-  },
-  {
    "t": "Hokus: Królestwo magii",
    "d": "2027-01-07",
    "h": "15:00",
    "u": "https://www.bilety24.pl/kino/623-hokus-krolestwo-magii-171776?id=1040576"
+  },
+  {
+   "t": "Kroniki lasu. Wildwood",
+   "d": "2027-01-07",
+   "h": "15:00",
+   "u": "https://www.bilety24.pl/kino/623-kroniki-lasu-wildwood-173401?id=1040585"
   },
   {
    "t": "Avengers: Doomsday / 2D NAP",
@@ -620,16 +626,16 @@
    "u": "https://www.bilety24.pl/kino/623-natura-milosci--169290?id=1040592"
   },
   {
-   "t": "Przez ścianę",
-   "d": "2027-01-07",
-   "h": "20:00",
-   "u": "https://www.bilety24.pl/kino/623-przez-sciane-168804?id=1040620"
-  },
-  {
    "t": "Avengers: Doomsday / 2D DUB",
    "d": "2027-01-07",
    "h": "20:00",
    "u": "https://www.bilety24.pl/kino/623-avengers-doomsday-2d-dub-170210?id=1040612"
+  },
+  {
+   "t": "Przez ścianę",
+   "d": "2027-01-07",
+   "h": "20:00",
+   "u": "https://www.bilety24.pl/kino/623-przez-sciane-168804?id=1040620"
   },
   {
    "t": "Angry Birds 3 Film",
@@ -1235,6 +1241,13 @@
  "leaflets": [
   {
    "shop": "Kaufland",
+   "name": "Gazetka Tygodnia",
+   "from": "2026-12-28",
+   "to": "2026-12-31",
+   "url": "https://blix.pl/sklep/kaufland/gazetka/545229/"
+  },
+  {
+   "shop": "Kaufland",
    "name": "Zimowe chwile przy wspólnym stole – Bols Marine i Becherovka",
    "from": "2026-12-27",
    "to": "2026-12-31",
@@ -1255,11 +1268,11 @@
    "url": "https://blix.pl/sklep/kaufland/gazetka/543525/"
   },
   {
-   "shop": "Kaufland",
-   "name": "Deszcz prezentów",
-   "from": "2026-12-17",
-   "to": "2026-12-31",
-   "url": "https://blix.pl/sklep/kaufland/gazetka/543468/"
+   "shop": "Lidl",
+   "name": "Katalog",
+   "from": "2027-01-04",
+   "to": "2027-01-09",
+   "url": "https://blix.pl/sklep/lidl/gazetka/545889/"
   },
   {
    "shop": "Lidl",
@@ -1284,20 +1297,6 @@
   },
   {
    "shop": "Biedronka",
-   "name": "Od poniedziałku",
-   "from": "2026-12-28",
-   "to": "2027-01-02",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/545871/"
-  },
-  {
-   "shop": "Biedronka",
-   "name": "Od poniedziałku, Z ladą tradycyjną",
-   "from": "2026-12-28",
-   "to": "2027-01-02",
-   "url": "https://blix.pl/sklep/biedronka/gazetka/545874/"
-  },
-  {
-   "shop": "Biedronka",
    "name": "Od wtorku, Z ladą tradycyjną",
    "from": "2026-12-22",
    "to": "2026-12-30",
@@ -1309,6 +1308,27 @@
    "from": "2026-12-22",
    "to": "2026-12-30",
    "url": "https://blix.pl/sklep/biedronka/gazetka/545721/"
+  },
+  {
+   "shop": "Biedronka",
+   "name": "Od poniedziałku, Z ladą tradycyjną",
+   "from": "2026-12-28",
+   "to": "2027-01-02",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/545868/"
+  },
+  {
+   "shop": "Biedronka",
+   "name": "Od poniedziałku",
+   "from": "2026-12-28",
+   "to": "2027-01-02",
+   "url": "https://blix.pl/sklep/biedronka/gazetka/545865/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Owoce i warzywa - przegląd cen i ciekawostki",
+   "from": "2026-12-28",
+   "to": "2027-01-03",
+   "url": "https://blix.pl/sklep/dino/gazetka/545625/"
   },
   {
    "shop": "Dino",
@@ -1330,13 +1350,6 @@
    "from": "2026-12-26",
    "to": "2026-12-29",
    "url": "https://blix.pl/sklep/dino/gazetka/545640/"
-  },
-  {
-   "shop": "Dino",
-   "name": "Mięso, pieczywo, nabiał - przegląd cen",
-   "from": "2026-12-26",
-   "to": "2026-12-29",
-   "url": "https://blix.pl/sklep/dino/gazetka/545655/"
   }
  ]
 }
