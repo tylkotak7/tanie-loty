@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:52:19.646Z",
+ "updated": "2027-01-02T06:47:40.940Z",
  "news": [
   {
    "t": "Czy fortuna była dziś po Twojej stronie? Zobacz wyniki losowań z 1.01.2027",
@@ -8,8 +8,8 @@
    "d": "2027-01-01"
   },
   {
-   "t": "Czy Twój zakład okazał się trafiony? Poznaj wyniki losowań z 1.01.2027",
-   "l": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOVIzNGc0MFVudFZfWW1ET3dGSm5yZnNCcEwyczBFU2EzYlpWd3ltOG5VeURDdnJhSTI2X283VVE5S3BqSnUyZHlmOUQyRmtFYXhXeVJvU3pMSlNGdW1zSkxnLU9oTmVqSk5mNlV6Um5lblNTcVpfanpwNXBESjVlNUdReHpiU1N3VjN0MUJpQUZkMktKNHpxeDlBUnl6S2kzSklsMFJsUmZpRnBXNGlBeVpvZGxmZU1tRThoZ09B?oc=5",
+   "t": "Zobacz najnowsze wyniki lotto z 1.01.2027. Przekonaj się, czy masz szczęście",
+   "l": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdy1EQmZoLVFta212Q1FURnRQRzBYN0pNako1NkFVVEJPNS0yT0NPWHRDWld6cE01bWFHaWV4N0lkUlBxbmhvX2g2SkJ3dGNVNDJYQUx1dndmdkRXZEx5RGlUWlRCS01uMGVqSjVmTnZuX1I0UFdFYlJnbTF6Sy1WdmJuaTlONnhYbFF6QXN1ZkNmQmF3d1doem9lLXIzajNOTWIyenprMkpJWG5OV2JJdEtWM1hfSlNBRGl2WW9tZ3NQQnRfYi1sXzJHNkd2WVoyb2VKMVln?oc=5",
    "s": "Wągrowiec Nasze Miasto",
    "d": "2027-01-01"
   },
@@ -44,9 +44,9 @@
    "d": "2026-12-31"
   },
   {
-   "t": "Tym żył Wągrowiec i powiat w 2026 roku",
-   "l": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVTM2VUdDMUFsWmktRG9YajQ4dk1fcjlNV2N1TmtEbnowTWxiTUVydERCWXJ6MU9iekdZb18zRVhzNnlFZXVuNXAzalRHeVhzUDFOZnBpOC05UlB3OV9XcU40dlkwNVl4MTQxUDY4VlJYVlNxdzFhTDlpYnJQQ0thaTJxU0ZPOXRfWVhKZ0I3VUg2eUFFQkpCcjhZT0RXQXE3aVE?oc=5",
-   "s": "Portal WRC",
+   "t": "Znów zawyją piły w wągrowieckim lesie. Uważaj na spacerze [MAPA]",
+   "l": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYkZ0VnR2ZXk5T3VEOExXN0cwVWlhcHdtVmozVmtoQ2hnWDRmZEtxVkNtY2FVamxxdG42WDdYdm1ncVdqRmVUOVBFNUpuQy1aeXY5NTRFWjRzNENpWDRrMEFOcWFnNF9jNkEtQUhMTjNNekVxbUg0OVh2aGdzaU0yNjBuaTNlZGpPZnp3RQ?oc=5",
+   "s": "Okno na Wągrowiec",
    "d": "2026-12-31"
   }
  ],
@@ -54,7 +54,7 @@
   "src": "autocentrum.pl, Polska",
   "pb95": 5.82,
   "on": 6.9,
-  "lpg": 3.84,
+  "lpg": 3.79,
   "date": "2027-01-02",
   "hist": [
    {
@@ -295,7 +295,7 @@
     "d": "2027-01-02",
     "pb95": 5.82,
     "on": 6.9,
-    "lpg": 3.84
+    "lpg": 3.79
    }
   ]
  },
@@ -1255,6 +1255,20 @@
   },
   {
    "shop": "Dino",
+   "name": "Zakupowe Inspiracje - produkty do domu i dodatki modowe",
+   "from": "2027-01-02",
+   "to": "2027-01-05",
+   "url": "https://blix.pl/sklep/dino/gazetka/546378/"
+  },
+  {
+   "shop": "Dino",
+   "name": "Zakupowe inspiracje w Dino",
+   "from": "2027-01-02",
+   "to": "2027-01-05",
+   "url": "https://blix.pl/sklep/dino/gazetka/546381/"
+  },
+  {
+   "shop": "Dino",
    "name": "Weekendowe okazje",
    "from": "2027-01-02",
    "to": "2027-01-02",
@@ -1266,20 +1280,6 @@
    "from": "2026-12-31",
    "to": "2027-01-05",
    "url": "https://blix.pl/sklep/dino/gazetka/546588/"
-  },
-  {
-   "shop": "Dino",
-   "name": "Nowości w Dino!",
-   "from": "2026-12-30",
-   "to": "2027-01-05",
-   "url": "https://blix.pl/sklep/dino/gazetka/546441/"
-  },
-  {
-   "shop": "Dino",
-   "name": "Najlepsze promocje!",
-   "from": "2026-12-30",
-   "to": "2027-01-05",
-   "url": "https://blix.pl/sklep/dino/gazetka/546345/"
   }
  ]
 }
